@@ -17,7 +17,20 @@
     <span><b>HELMET HEROES</b><i>WIKI</i></span>
   </a>
   <nav class="tabs" id="tabs"></nav>
-  <label class="search" id="topsearch"></label>
+  <div id="visits" style="display:flex;justify-content:flex-end;align-items:center;min-height:32px"></div>
+<script>
+(function(){
+  var h = location.hostname;
+  if (!/\.onrender\.com$/.test(h)) return;
+  var i = document.createElement("img");
+  i.alt = "Total visits";
+  i.src = "https://hits.sh/" + h + "/home.svg?label=Total%20visits&color=d6a84b";
+  i.style.height = "30px";
+  i.style.borderRadius = "8px";
+  i.style.boxShadow = "0 2px 8px rgba(0,0,0,.35)";
+  document.getElementById("visits").appendChild(i);
+})();
+</script>
 </header>
 
 <div class="shell">
