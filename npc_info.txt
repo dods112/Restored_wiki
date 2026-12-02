@@ -1,118 +1,131 @@
---- npc-art.js ---
-(function () {
-  const DIR = "helmet_heroes_by_category/NPCs/";
-  const EXT = [".png", ".jpg", ".webp", ".gif"];
-  const ALIAS = { "Craftman": "Craft-Man" };
-  let obs;
-
-  function loadChain(img, name, card) {
-    const names = [name, ALIAS[name]].filter(Boolean);
-    const tries = [];
-    names.forEach(n => EXT.forEach(e => tries.push(DIR + encodeURIComponent(n) + e)));
-    let i = 0;
-    img.onerror = () => {
-      i++;
-      if (i < tries.length) img.src = tries[i];
-      else { card.classList.add("npc-noimg"); img.parentElement.remove(); }
-    };
-    img.src = tries[0];
-  }
-
-  function enhance() {
-    const main = document.getElementById("main");
-    if (!main) return;
-    if (obs) obs.disconnect();
-    main.querySelectorAll("h2").forEach(h2 => {
-      if (!/npc/i.test(h2.textContent)) return;
-      const sec = h2.closest(".sec") || h2.parentElement;
-      sec.querySelectorAll("h3, h4").forEach(h => {
-        if (h.closest(".npc-card")) return;
-        const card = h.parentElement;
-        if (!card || card === sec || card.dataset.npc) return;
-        if (card.querySelectorAll("h3, h4").length !== 1) return;
-        card.dataset.npc = "1";
-        const name = h.textContent.trim();
-        const body = document.createElement("div");
-        body.className = "npc-body";
-        while (card.firstChild) body.appendChild(card.firstChild);
-        const wrap = document.createElement("div");
-        wrap.className = "npc-art";
-        const img = document.createElement("img");
-        img.alt = name;
-        wrap.appendChild(img);
-        card.classList.add("npc-card");
-        card.appendChild(wrap);
-        card.appendChild(body);
-        loadChain(img, name, card);
-      });
-    });
-    start();
-  }
-
-  function start() {
-    const main = document.getElementById("main");
-    if (!main) return;
-    if (!obs) {
-      let t;
-      obs = new MutationObserver(() => { clearTimeout(t); t = setTimeout(enhance, 80); });
-    }
-    obs.observe(main, { childList: true, subtree: true });
-  }
-
-  window.addEventListener("DOMContentLoaded", enhance);
-  enhance();
-})();
---- TABS ---
-const TABS=[["home","Home"],["crafting","Crafting"],["chopping","Chopping"],["fishing","Fishing"],["pets","Pets"],["weapons","Weapons"],["gear","Gear"]];
-const dbMount=k=>`<div id="db-${k}"></div>`;
-const head=(t,sub)=>`<div class="sec" style="margin-top:0"><h2 style="font-size:28px">${t}</h2><p class="muted" style="margin:-6px 0 0">${sub}</p></div>`;
-
---- router ---
-420: PAGES
-422: const TABS=[["home","Home"],["crafting","Crafting"],["chopping","Chopping"],["fishing","Fishing"],["pets","Pets"],["weapons","Weapons"],["gear","Gear"]];
-426: const PAGES={
-594: $("#tabs").innerHTML=TABS.map(t=>`<a href="#${t[0]}" class="${t[0]===cur?"on":""}">${ICON(t[0])}${t[1]}</a>`).join("");
-596: <div class="menu">${TABS.map(t=>`<a href="#${t[0]}" class="${t[0]===cur?"on":""}">${ICON(t[0])}${t[1]}</a>`).join("")}</div>
-604: $("#bottom").innerHTML=TABS.map(t=>`<a href="#${t[0]}" class="${t[0]===cur?"on":""}">${ICON(t[0])}${t[1]}</a>`).join("");
-608: const key=(location.hash||"#home").slice(1);
-609: cur=PAGES[key]?key:"home";
-611: $("#main").innerHTML=PAGES[cur]();
-654: window.addEventListener("hashchange",()=>{closeModal();render();});
---- icons ---
-const PNG={home:"helmet_heroes_by_category/Artillery_Weapons/Bazooka.png",crafting:"helmet_heroes_by_category/Crafting/Blue Mushroom Cube.png",chopping:"helmet_heroes_by_category/Chopping/Blue Mushroom Log.png",fishing:"helmet_heroes_by_category/Fishing/Clipper.png",pets:"helmet_heroes_by_category/Pets/Pet Abomino.png",weapons:"helmet_heroes_by_category/Artillery_Weapons/AK47.png"};const NAVIMG={home:["Artillery_Weapons","Bazooka"],gear:["Shields","God Shield"],weapons:["Artillery_Weapons","Bazooka"],pets:["Pets",["Pet Abomino","Pet Tebra","Tebra","Abomino"]],fishing:["Fishing","Clipper"],chopping:["Chopping","Palm Tree Log"],crafting:["Crafting","Blue Mushroom Cube"]};const ICON=(n,c="")=>NAVIMG[n]?ico(NAVIMG[n][0],NAVIMG[n][1],"nav "+c):PNG[n]?`<img class="i ${c} icon-png" src="${PNG[n]}" alt="" loading="lazy">`:ICON_SVG(n,c);const SEARCH_HTML=`${ICON("search")}<input placeholder="Search this wiki..." autocomplete="off" data-q>`;
-
-function nav(){
-  $("#tabs").innerHTML=TABS.map(t=>`<a href="#${t[0]}" class="${t[0]===cur?"on":""}">${ICON(t[0])}${t[1]}</a>`).join("");
-  $("#side").innerHTML=`
-    <div class="menu">${TABS.map(t=>`<a href="#${t[0]}" class="${t[0]===cur?"on":""}">${ICON(t[0])}${t[1]}</a>`).join("")}</div>
-    <div class="sub">
-      <div class="sec-title">Resources</div>
-      <a href="https://helmet-heroes.fandom.com/" target="_blank" rel="noopener">${ICON("link")}Fandom source</a>
-      <a href="https://www.helmet-heroes.com/" target="_blank" rel="noopener">${ICON("link")}Official site</a>
-      <a href="#home" data-clear="1">${ICON("search")}Global search</a>
-    </div>
-    <div class="promo"><h4>Explore. Learn. Play!</h4><p>Everything about Helmet Heroes in one place.</p></div>`;
-  $("#bottom").innerHTML=TABS.map(t=>`<a href="#${t[0]}" class="${t[0]===cur?"on":""}">${ICON(t[0])}${t[1]}</a>`).join("");
-}
-
-function render(){
-  const key=(location.hash||"#home").slice(1);
-  cur=PAGES[key]?key:"home";
-  nav();
-  $("#main").innerHTML=PAGES[cur]();
---- NPC files ---
-Albert.png
-Alfred.png
-Alpipa.png
-Andrew.png
-Anoop.png
-Arny.png
-Barbara.png
-Bartholomew.png
-Ben.png
-Bert.png
-Betty.png
-Billbert.png
-Blaire.png
-Bobby.png
-Brad Anderson.png
+--- script linked? ---
+C:\Users\ASUS\Desktop\apk\Restored_wiki\index.html:57:<script src="npc-faces.js"></script>
+--- picture files ---
+helmet_heroes_by_category\NPCs\Albert.png
+helmet_heroes_by_category\NPCs\Alfred.png
+helmet_heroes_by_category\NPCs\Alpipa.png
+helmet_heroes_by_category\NPCs\Andrew.png
+helmet_heroes_by_category\NPCs\Anoop.png
+helmet_heroes_by_category\NPCs\Arny.png
+helmet_heroes_by_category\NPCs\Barbara.png
+helmet_heroes_by_category\NPCs\Bartholomew.png
+helmet_heroes_by_category\NPCs\Ben.png
+helmet_heroes_by_category\NPCs\Bert.png
+helmet_heroes_by_category\NPCs\Betty.png
+helmet_heroes_by_category\NPCs\Billbert.png
+helmet_heroes_by_category\NPCs\Blaire.png
+helmet_heroes_by_category\NPCs\Bobby.png
+helmet_heroes_by_category\NPCs\Brad Anderson.png
+helmet_heroes_by_category\NPCs\Brody.png
+helmet_heroes_by_category\NPCs\Butch.png
+helmet_heroes_by_category\NPCs\Carter.png
+helmet_heroes_by_category\NPCs\Cassie.png
+helmet_heroes_by_category\NPCs\Chad.png
+helmet_heroes_by_category\NPCs\Chance.png
+helmet_heroes_by_category\NPCs\Charles.png
+helmet_heroes_by_category\NPCs\Chipper.png
+helmet_heroes_by_category\NPCs\Chris.png
+helmet_heroes_by_category\NPCs\Christy.png
+helmet_heroes_by_category\NPCs\Chucky.png
+helmet_heroes_by_category\NPCs\Clark.png
+helmet_heroes_by_category\NPCs\Cleveland.png
+helmet_heroes_by_category\NPCs\Craft-Man.png
+helmet_heroes_by_category\NPCs\Craftman.png
+helmet_heroes_by_category\NPCs\Dan.png
+helmet_heroes_by_category\NPCs\Daniel.png
+helmet_heroes_by_category\NPCs\Donald.png
+helmet_heroes_by_category\NPCs\Drew.png
+helmet_heroes_by_category\NPCs\Fredward.png
+helmet_heroes_by_category\NPCs\Gary.png
+helmet_heroes_by_category\NPCs\Gellius.png
+helmet_heroes_by_category\NPCs\Geraldo.png
+helmet_heroes_by_category\NPCs\Gordon.png
+helmet_heroes_by_category\NPCs\Hambone.png
+helmet_heroes_by_category\NPCs\Hamlet.png
+helmet_heroes_by_category\NPCs\Heath.png
+helmet_heroes_by_category\NPCs\Howard.png
+helmet_heroes_by_category\NPCs\Hubert.png
+helmet_heroes_by_category\NPCs\Jim Sanders.png
+helmet_heroes_by_category\NPCs\Jimmy.png
+helmet_heroes_by_category\NPCs\Joshua.png
+helmet_heroes_by_category\NPCs\Keith.png
+helmet_heroes_by_category\NPCs\Kyle Anderson.png
+helmet_heroes_by_category\NPCs\Lamar.png
+helmet_heroes_by_category\NPCs\Larry.png
+helmet_heroes_by_category\NPCs\Lewis.png
+helmet_heroes_by_category\NPCs\Lottery Man.png
+helmet_heroes_by_category\NPCs\Mad Ricky.png
+helmet_heroes_by_category\NPCs\Margret.png
+helmet_heroes_by_category\NPCs\Markus.png
+helmet_heroes_by_category\NPCs\Martin.png
+helmet_heroes_by_category\NPCs\Maxwell.png
+helmet_heroes_by_category\NPCs\Michael.png
+helmet_heroes_by_category\NPCs\Milton.png
+helmet_heroes_by_category\NPCs\Mitchell.png
+helmet_heroes_by_category\NPCs\Mizon.png
+helmet_heroes_by_category\NPCs\Mystic.png
+helmet_heroes_by_category\NPCs\Ned.png
+helmet_heroes_by_category\NPCs\Nicolas.png
+helmet_heroes_by_category\NPCs\Pablo.png
+helmet_heroes_by_category\NPCs\Patrick.png
+helmet_heroes_by_category\NPCs\R.J..png
+helmet_heroes_by_category\NPCs\Ralph.png
+helmet_heroes_by_category\NPCs\Rebecca.png
+helmet_heroes_by_category\NPCs\Ricardo.png
+helmet_heroes_by_category\NPCs\Rita.png
+helmet_heroes_by_category\NPCs\Ron Anderson.png
+helmet_heroes_by_category\NPCs\Ronald.png
+helmet_heroes_by_category\NPCs\Sales Man.png
+helmet_heroes_by_category\NPCs\Sam Shoe.png
+helmet_heroes_by_category\NPCs\Samuel.png
+helmet_heroes_by_category\NPCs\Scarlet.png
+helmet_heroes_by_category\NPCs\Scott.png
+helmet_heroes_by_category\NPCs\Shane Shield.png
+helmet_heroes_by_category\NPCs\Sneed.png
+helmet_heroes_by_category\NPCs\Snoop.png
+helmet_heroes_by_category\NPCs\Susan.png
+helmet_heroes_by_category\NPCs\Tanner.png
+helmet_heroes_by_category\NPCs\Tanya.png
+helmet_heroes_by_category\NPCs\Ted.png
+helmet_heroes_by_category\NPCs\Thomas.png
+helmet_heroes_by_category\NPCs\Tiberius.png
+helmet_heroes_by_category\NPCs\Toddwell.png
+helmet_heroes_by_category\NPCs\Train Shack Man.png
+helmet_heroes_by_category\NPCs\Travis.png
+helmet_heroes_by_category\NPCs\Tristan.png
+helmet_heroes_by_category\NPCs\Val.png
+helmet_heroes_by_category\NPCs\Vince.png
+helmet_heroes_by_category\NPCs\Viper.png
+helmet_heroes_by_category\NPCs\Wallace.png
+helmet_heroes_by_category\NPCs\Walter.png
+helmet_heroes_by_category\NPCs\Wayne.png
+helmet_heroes_by_category\NPCs\William.png
+helmet_heroes_by_category\NPCs\Wilson.png
+helmet_heroes_by_category\NPCs\Wood Man Steve.png
+helmet_heroes_by_category\NPCs\Wood Man Tim.png
+--- files that mention NPC pictures ---
+extra-stats.js:15: Coal Blazer|785|340-395|Fire Damage +45|4.3|No|34,600,000|12,110,000|Isaac Jr|3 Shiny Lava Reef Fish, 1 Flame Coy
+extra-stats.js:16: Inferno|800|460-520|Fire Damage +55|5.8|Yes|44,000,000|15,399,999|Isaac Jr|1 Shiny Lava Spud, 3 Colored Wood, 4 Robot Bar, 3 Flame Coy
+extra-stats.js:25: Millennium Bow|795|438-514|-|100|Yes|38,000,000|13,300,000|Isaac Jr|3 Plant Fungus, 3 Junk Wood, 3 Robot Bar
+extra-stats.js:30: Phantom Wand|301|106-139|-|3.1|No|2,600,000|910,000|Isaac Jr|3 Stagnant Scum, 3 Glowshine, 3 Robot Bar
+extra-stats.js:31: Phantom Staff|320|173-225|-|4.7|Yes|3,700,000|1,295,000|Isaac Sr|1 Shiny Ice Fish, 7 Robot Bar
+extra-stats.js:32: Hydro Tech Wand|373|139-168|-|-|No|5,900,000|2,064,999|Isaac Jr|3 Stagnant Scum, 3 Glowshine, 3 Robot Bar
+extra-stats.js:33: Hydro Tech Staff|390|218-260|-|5.5|Yes|37,800,000|13,230,000|Isaac Sr|1 Shiny Ice Fish, 7 Robot Bar
+extra-stats.js:36: Empowered Wand|796|280-315|-|4.3|No|34,000,000|11,900,000|Isaac Jr|3 Stagnant Scum, 3 Glowshine, 3 Robot Bar
+extra-stats.js:37: Empowered Staff|797|330-380|-|5.5|Yes|37,800,000|13,230,000|Isaac Sr|1 Shiny Ice Fish, 7 Robot Bar
+extra-stats.js:46: Corruptor|800|290-385|360|70|Yes|38,500,000|13,475,000|Isaac Jr|2 Mud Fish, 3 Dark Toad, 4 Chestnut Wood
+gear.js:129: { name: "Corruption Helmet", type: "Helmet", folder: "Helmets", lvl: 748, def: 320, pow: 12, rng: 0, mag: 0, art: 160, cost: 31000000, value: 10850000, shop: "Isaac Sr", mats: ["Omate x1", "Mud Fish x
+gear.js:130: { name: "Millennium Helmet", type: "Helmet", folder: "Helmets", lvl: 748, def: 340, pow: 0, rng: 170, mag: 8, art: 0, cost: 32000000, value: 11200000, shop: "Isaac Sr", mats: ["Shiny Greenspot x2", "P
+gear.js:131: { name: "Winged Skull Helmet", type: "Helmet", folder: "Helmets", lvl: 749, def: 300, pow: 4, rng: 0, mag: 200, art: 0, cost: 33000000, value: 11550000, shop: "Isaac Sr", mats: ["Blue Mushroom Cube x2
+gear.js:132: { name: "Magma Helmet", type: "Helmet", folder: "Helmets", lvl: 750, def: 450, pow: 175, rng: 0, mag: 0, art: 0, cost: 35000000, value: 12250000, shop: "Isaac Sr", mats: ["Lava Reef Fish x4", "Lava Sp
+gear.js:231: { name: "Magma Armor", type: "Armor", folder: "Armors", lvl: 745, def: 430, pow: 178, rng: 0, mag: 2, art: 0, cost: 31000000, value: 10850000, shop: "Isaac Sr", mats: ["Shiny Lava Reef Fish x1", "Shin
+gear.js:232: { name: "Millennium Armor", type: "Armor", folder: "Armors", lvl: 745, def: 321, pow: 0, rng: 153, mag: 7, art: 0, cost: 30000000, value: 10500000, shop: "Isaac Sr", mats: ["Shiny Clipper x1", "Clippe
+gear.js:233: { name: "Corruption Armor", type: "Armor", folder: "Armors", lvl: 746, def: 315, pow: 11, rng: 0, mag: 0, art: 145, cost: 30500000, value: 10675000, shop: "Isaac Jr", mats: ["Shiny Root Fish x1", "Oma
+gear.js:234: { name: "Empowered Armor", type: "Armor", folder: "Armors", lvl: 746, def: 290, pow: 2, rng: 0, mag: 180, art: 0, cost: 32000000, value: 11200000, shop: "Isaac Sr", mats: ["Ice Fish x3", "Shiny Peep F
+gear.js:332: { name: "Magma Legs", type: "Legging", folder: "Leggings", lvl: 740, def: 400, pow: 140, rng: 0, mag: 1, art: 0, cost: 28500000, value: 9975000, shop: "Isaac Sr", mats: ["Lava Reef Fish x2", "Lava Spu
+gear.js:333: { name: "Millennium Legs", type: "Legging", folder: "Leggings", lvl: 745, def: 310, pow: 0, rng: 150, mag: 6, art: 0, cost: 27800000, value: 9730000, shop: "Isaac Sr", mats: ["Pootnick x6", "Palm Tree
+gear.js:334: { name: "Corruption Legs", type: "Legging", folder: "Leggings", lvl: 746, def: 300, pow: 11, rng: 0, mag: 0, art: 135, cost: 28000000, value: 9800000, shop: "Isaac Jr", mats: ["Shiny Root Fish x1", "S
+gear.js:335: { name: "Empowered Legs", type: "Legging", folder: "Leggings", lvl: 746, def: 285, pow: 2, rng: 0, mag: 160, art: 0, cost: 27000000, value: 9450000, shop: "Isaac Jr", mats: ["Shiny Ice Fish x2", "Snow
+script.js:131: ["Coal Blazer",785,"340-395","Fire Damage +45","4.3","No",34600000,12110000,"Isaac Jr",[["Shiny Lava Reef Fish",3],["Flame Coy",1]]],
+script.js:132: ["Inferno",800,"460-520","Fire Damage +55","5.8","Yes",44000000,15399999,"Isaac Jr",[["Shiny Lava Spud",1],["Colored Wood",3],["Robot Bar",4],["Flame Coy",3]]],
+script.js:144: ["Millennium Bow",795,"438-514","-","100","Yes",38000000,13300000,"Isaac Jr",[["Plant Fungus",3],["Junk Wood",3],["Robot Bar",3]]],

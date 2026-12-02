@@ -279,7 +279,7 @@ const DB={
     ${it.special?`<h3>Special effect</h3><div class="xl">${specialTags(it.special)}</div>`:""}
     ${it.mats?`<h3>Crafting materials</h3><div class="chips">${it.mats.map(m=>`<span class="mat">${m[0]} <b>x${m[1]}</b></span>`).join("")}</div>`:""}
     ${related.length?`<h3>Related items</h3><div class="xl">${related.map(([k,i])=>{const it2=DB[k].items[i];return `<button data-open="${k}:${i}">${it2.name}</button>`}).join("")}</div>`:""}
-    ${it.costRaw&&it.costRaw.includes("Ticket")?`<p class="muted">Payvault item (10 Tickets).</p>`:""}`;}
+        ${String(it.costRaw ?? "").includes("Ticket")?`<p class="muted">Payvault item (10 Tickets).</p>`:""}`;}
  },
 
  recipes:{
