@@ -1,0 +1,58 @@
+﻿(function () {
+  const modal = document.getElementById("modal");
+  const mbox = document.getElementById("mbox");
+  if (!modal || !mbox) return;
+
+  const LOG_NPCS = ["Wood Man Steve", "Wood Man Tim"];
+  const ARMOR_NPCS = ["Jerry", "Scott", "Craftman", "Craft-Man"];
+  const ARMOR_TYPES = ["Helmet", "Armor", "Legging", "Shoes", "Shield"];
+
+  const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+  function logList() {
+    if (typeof LOGS === "undefined") return "<p class='muted'>No log data found.</p>";
+    return `<div class="xl">` + LOGS.map((l, i) => {
+      const n = l.refined || l.name || l.log || ("Log " + (i + 1));
+      return `<button data-open="logs:${i}">${esc(n)}</button>`;
+    }).join("") + `</div><p class="muted" style="margin-top:10px">Click a log to see where it comes from.</p>`;
+  }
+
+  function craftList(name) {
+    if (typeof GEAR_DATA === "undefined") return "<p class='muted'>No gear data found.</p>";
+    const items = GEAR_DATA.filter(g => g.mats && g.mats.length && ARMOR_TYPES.includes(g.type));
+    if (!items.length) return "<p class='muted'>No craftable items found.</p>";
+    return ARMOR_TYPES.map(t => {
+      const rows = items.filter(g => g.type === t).sort((a, b) => a.lvl - b.lvl);
+      if (!rows.length) return "";
+      return `<h3>${t}</h3>` + rows.map(g =>
+        `<div class="npc-recipe"><b>${esc(g.name)}</b><span class="muted">Lv ${g.lvl}</span><div class="npc-mats">${(g.mats || []).map(m => `<span class="mat">${esc(m)}</span>`).join("")}</div></div>`
+      ).join("");
+    }).join("");
+  }
+
+  function open(card) {
+    const name = (card.querySelector("h3,h4") || {}).textContent || "";
+    const n = name.trim();
+    const img = card.querySelector(".npc-art img");
+    const rows = [...card.querySelectorAll(".npc-body .row")].map(r => r.innerText.replace(/\s+/g, " ").trim());
+    const text = [...card.querySelectorAll(".npc-body > *:not(h3):not(h4):not(.row)")].map(e => e.textContent.trim()).filter(Boolean).join(" ");
+
+    let list = "";
+    if (LOG_NPCS.includes(n)) list += `<h3>Refined logs</h3>` + logList();
+    if (n === "Wood Man Steve") list += `<h3>Crafts weapons for Cowboys</h3><p class="muted">Bring him the materials and he crafts them.</p>`;
+    if (ARMOR_NPCS.includes(n)) list += craftList(n);
+    if (!list) list = `<p class="muted">No crafting list for this NPC yet.</p>`;
+
+    mbox.innerHTML = `<button class="mx" id="npcx" aria-label="Close">\u00d7</button>
+      <div class="mhead">${img ? `<img class="npc-pop-img" src="${img.src}" alt="">` : ""}<div><h2>${esc(n)}</h2>${rows.map(r => `<span class="tag">${esc(r)}</span>`).join(" ")}</div></div>
+      ${text ? `<p class="muted">${esc(text)}</p>` : ""}${list}`;
+    modal.classList.remove("hide");
+  }
+
+  document.addEventListener("click", e => {
+    if (e.target.closest("#npcx")) { modal.classList.add("hide"); return; }
+    if (e.target.closest(".npc-card button, .npc-card a")) return;
+    const card = e.target.closest(".npc-card");
+    if (card) open(card);
+  });
+})();

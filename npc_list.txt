@@ -1,0 +1,2016 @@
+============================================================
+Albert
+Purpose: Albert stands in Brick Dungeon wielding a pickaxe and wearing a racing helmet. He gives the player a riddle that you must go around talking to the NPCs he lists off, and collecting the letters that correspond with each.
+Items / lists on page:
+  - Albert
+  - Albert
+  - Statistics
+  - Gender | Male
+  - Location | (#23) Goo Dungeon
+  - Mission | Complete Albert's Puzzle
+============================================================
+Alfred
+Purpose: Alfred is a man at Palm Forest. He offers advice to the player on killing monsters to gain experience, which will allow the player to weild better weapons and wear better armor.
+Items / lists on page:
+  - Alfred
+  - Alfred
+  - Statistics
+  - Gender | Male
+  - Location | (#2) Palm Forest
+============================================================
+Alpipa
+Purpose: Alpipa is a vendor who operates a shop in Death Valley. He sells mid to high level gear.
+Items / lists on page:
+  - Alpipa
+  - Alpipa
+  - Statistics
+  - Gender | Male
+  - Location | (#65) Death Valley
+  - Service | Shop
+  - Armor Name Test | Level Test | Defense Test | Power Test | Range Test | Magic Test | Artillery Test | price/Buy Test | price/Sell Test | Shop Test
+  - Leather Helmet | 14 | 22 | 2 | 2 | 0 | 0 | 3,400 | 1,190 | Alpipa
+  - Racing Helmet | 17 | 29 | 1 | 0 | 0 | 0 | 6,000 | 2,100 | Alpipa
+  - Army Helmet | 18 | 31 | 3 | 3 | 0 | 0 | 6,500 | 2,275 | Alpipa
+  - Roman Helmet | 19 | 35 | 8 | 0 | 2 | 0 | 7,000 | 2,450 | Alpipa
+  - Blue Face Helmet | 23 | 42 | 4 | 0 | 1 | 0 | 8,200 | 2,870 | Alpipa
+  - Sugarloaf Helmet | 26 | 48 | 5 | 0 | 0 | 0 | 10,000 | 3,500 | Alpipa
+  - Roman Robe | 10 | 13 | 2 | 2 | 0 | 0 | 2,800 | 979 | Alpipa
+  - Roman Leggings | 9 | 15 | 1 | 2 | 0 | 0 | 2,400 | 840 | Alpipa
+  - Leather Archer Armor | 11 | 16 | 1 | 8 | 0 | 0 | 3,400 | 1,190 | Alpipa
+  - Archer Leather Legs | 10 | 15 | 0 | 7 | 0 | 0 | 3,200 | 1,120 | Alpipa
+  - Leather Armor | 10 | 19 | 2 | 2 | 0 | 0 | 3,000 | 1,050 | Alpipa
+  - Leather Legs | 10 | 17 | 2 | 2 | 0 | 0 | 2,800 | 979 | Alpipa
+  - Chainmail | 15 | 23 | 3 | 0 | 0 | 0 | 5,000 | 1,750 | Alpipa
+  - Chainmail Legs | 15 | 20 | 3 | 0 | 0 | 0 | 4,500 | 1,575 | Alpipa
+  - Weapon Name Test | Level Test | Damage Test | Special Test | Reach Test | Two-Handed Test | price/Buy Test | price/Sell Test | Shop Test
+  - Single Sphere Wand | 10 | 12 - 24 | - | 3 | No | 2,400 | 840 | Alpipa
+  - Blue Sphere Staff | 13 | 24 - 45 | - | 3.7 | Yes | 5,800 | 2,029 | Alpipa
+  - Sythe | 12 | 35 - 50 | - | 3.9 | Yes | 4,200 | 1,470 | Alpipa
+  - Single Battle Axe | 17 | 21 - 39 | - | 3 | No | 3,600 | 1,260 | Alpipa
+  - Teardrop Blade | 21 | 49 - 75 | - | 4.2 | Yes | 9,900 | 3,465 | Alpipa
+  - Halberd | 31 | 61 - 90 | - | 5.7 | Yes | 24,000 | 8,400 | Alpipa
+  - Death Bringer | 46 | 97 - 135 | - | 4.9 | Yes | 55,000 | 19,250 | Alpipa
+  - Guardians Warhammer | 49 | 89 - 160 | - | 4.3 | Yes | 59,000 | 20,650 | Alpipa
+============================================================
+Andrew
+Purpose: Andrew is a young man located at Mushroom Village. He says that he loves the Mushroom Village and tells you how good place to live this village is.
+Items / lists on page:
+  - Andrew
+  - Andrew
+  - Statistics
+  - Gender | Male
+  - Location | (#13) Mushroom Village
+============================================================
+Anoop
+Purpose: Anoop is a young man who resides in Heath's Training Ground.
+Items / lists on page:
+  - Anoop
+  - Anoop
+  - Statistics
+  - Gender | Male
+  - Location | (#7) Heath's Training Ground
+  - Service | Shop
+  - Weapon Name Test | Level Test | Damage Test | Special Test | Reach Test | Two-Handed Test | price/Buy Test | price/Sell Test | Shop Test
+  - Basic Wand | 2 | 4 - 9 | - | 2.3 | No | 300 | 105 | Anoop
+  - Star Wand | 7 | 8 - 19 | - | 2.5 | No | 1,200 | 420 | Anoop
+  - Basic Magic Staff | 6 | 19 - 32 | - | 3.7 | Yes | 2,500 | 875 | Anoop
+  - Leaf Bow | 3 | 3 - 8 | - | 100 | Yes | 900 | 315 | Anoop
+  - Triple Leaf Bow | 8 | 8 - 14 | - | 100 | Yes | 2,000 | 700 | Anoop
+  - Medium Bow | 9 | 12 - 18 | - | 100 | Yes | 3,000 | 1,050 | Anoop
+  - Leaf Pad Bow | 10 | 15 - 24 | - | 100 | Yes | 4,800 | 1,680 | Anoop
+  - Thorn Bow | 14 | 27 - 38 | - | 100 | Yes | 8,300 | 2,905 | Anoop
+  - Sai | 5 | 13 - 20 | - | 2.9 | No | 800 | 280 | Anoop
+  - Fireman Hatchet | 7 | 14 - 26 | - | 2.9 | No | 1,000 | 350 | Anoop
+  - Shaman Wand | 55 | 38 - 56 | - | 3.8 | No | 90,000 | 31,499 | Anoop
+  - Shaman Staff | 68 | 72 - 98 | - | 5.5 | Yes | 145,000 | 50,750 | Anoop
+  - Archaic Bow | 110 | 95 - 125 | - | 100 | Yes | 360,000 | 125,999 | Anoop
+  - Armor Name Test | Level Test | Defense Test | Power Test | Range Test | Magic Test | Artillery Test | price/Buy Test | price/Sell Test | Shop Test
+  - Crumby Wizard Hat | 5 | 8 | 0 | 0 | 3 | 0 | 1,300 | 454 | Anoop
+  - Brown Wizard Robe | 5 | 11 | 0 | 0 | 2 | 0 | 1,800 | 630 | Anoop
+  - Brown Wizard Pants | 5 | 11 | 0 | 0 | 2 | 0 | 1,700 | 595 | Anoop
+  - Red Wizard Robe | 9 | 12 | 0 | 0 | 5 | 0 | 3,200 | 1,120 | Anoop
+  - Red Wizard Pants | 8 | 13 | 0 | 0 | 4 | 0 | 2,800 | 979 | Anoop
+  - Red Wizard Hat | 8 | 12 | 0 | 0 | 7 | 0 | 4,000 | 1,400 | Anoop
+  - Blue Wizard Hat | 30 | 13 | 0 | 0 | 14 | 0 | 8,000 | 2,800 | Anoop
+  - Blue Wizard Belt Hat | 34 | 14 | 0 | 0 | 18 | 0 | 11,000 | 3,849 | Anoop
+  - Elf Shoe | 5 | 6 | 0 | 4 | 1 | 0 | 800 | 280 | Anoop
+  - Elf Bell Shoe | 8 | 7 | 0 | 5 | 1 | 0 | 1,300 | 454 | Anoop
+  - Archaic Helmet | 112 | 87 | 7 | 31 | 0 | 0 | 412,000 | 144,200 | Anoop
+  - Archaic Armor | 115 | 69 | 6 | 36 | 0 | 0 | 380,000 | 133,000 | Anoop
+  - Archaic Legs | 113 | 64 | 5 | 30 | 0 | 0 | 356,000 | 124,599 | Anoop
+============================================================
+Arny
+Purpose: Arny is a young man located at Tropical Beach. He says that he is too lazy to give his letter for his pal Cleveland .
+Items / lists on page:
+  - Arny
+  - Arny
+  - Statistics
+  - Gender | Male
+  - Location | (#7) Tropical Beach
+  - Mission | Give Cleveland His Letter
+============================================================
+Barbara
+Purpose: Barbara is the healer who restores player's HP and MP at Arena Entrance. She does not have a stick in her overworld sprite unlike in her healing sprite.
+Items / lists on page:
+  - Barbara
+  - Barbara
+  - Statistics
+  - Gender | Female
+  - Location | (#26) Arena Entrance
+  - Service | Healing
+============================================================
+Bartholomew
+Purpose: Bartholomew is an NPC at the very top of Beholder Lookout. He sells Beholder, Kreeton, Repguana, Darkane, and Bladed armor and weapons.
+Items / lists on page:
+  - Bartholomew
+  - Bartholomew
+  - Statistics
+  - Gender | Male
+  - Location | (#52) Bartholomew's Shop
+  - Service | Shop
+  - Weapon Name Test | Level Test | Damage Test | Special Test | Reach Test | Two-Handed Test | price/Buy Test | price/Sell Test | Shop Test
+  - Beholder Sword | 125 | 107-152 | - | 3.9 | No | 270,000 | 94,500 | Bartholomew
+  - Beholder Axe | 126 | 157-230 | - | 4.6 | Yes | 450,000 | 157,500 | Bartholomew
+  - Kreeton Cutter | 190 | 135-180 | - | 3.7 | No | 525,000 | 183,750 | Bartholomew
+  - Eye of Kreeton | 201 | 236-291 | - | 5.4 | Yes | 860,000 | 301,000 | Bartholomew
+  - Darkane Wand | 178 | 85 - 118 | - | 2.8 | No | 680,000 | 237,999 | Bartholomew
+  - Darkane Staff | 193 | 154 - 192 | - | 4.7 | Yes | 800,000 | 280,000 | Bartholomew
+  - Repguana Bow | 180 | 120 - 148 | - | 100 | Yes | 880,000 | 308,000 | Bartholomew
+  - Brooding Fire Axe | 248 | 122 - 185 | +24 Fire Damage | 4.1 | No | 900,000 | 315,000 | Bartholomew
+  - Electric Barracuda | 265 | 233 - 290 | +37 Shock Damage | 5.2 | Yes | 1,500,000 | 525,000 | Bartholomew
+  - Armor Name Test | Level Test | Defense Test | Power Test | Range Test | Magic Test | Artillery Test | price/Buy Test | price/Sell Test | Shop Test
+  - Beholder Boot | 74 | 38 | 13 | 0 | 0 | 0 | 90,000 | 31,499 | Bartholomew
+  - Kreeton Helmet | 210 | 150 | 43 | 0 | 0 | 0 | 1,350,000 | 472,499 | Bartholomew
+  - Kreeton Armor | 210 | 118 | 35 | 0 | 0 | 0 | 995,000 | 348,250 | Bartholomew
+  - Kreeton Legs | 206 | 105 | 28 | 0 | 0 | 0 | 820,000 | 287,000 | Bartholomew
+  - Darkane Hood Helmet | 235 | 94 | 8 | 0 | 50 | 0 | 1,300,000 | 455,000 | Bartholomew
+  - Darkane Armor | 225 | 75 | 5 | 0 | 49 | 0 | 1,050,000 | 367,500 | Bartholomew
+  - Darkane Legs | 224 | 73 | 5 | 0 | 45 | 0 | 875,000 | 306,250 | Bartholomew
+  - Repguana Helmet | 190 | 105 | 0 | 40 | 0 | 0 | 1,100,000 | 385,000 | Bartholomew
+  - Repguana Armor | 190 | 86 | 0 | 45 | 0 | 0 | 1,000,000 | 350,000 | Bartholomew
+  - Repguana Legs | 190 | 82 | 0 | 38 | 0 | 0 | 840,000 | 294,000 | Bartholomew
+  - Bladed Helmet | 265 | 167 | 48 | 0 | 0 | 0 | 2,150,000 | 752,500 | Bartholomew
+  - Bladed Armor | 262 | 132 | 41 | 0 | 0 | 0 | 1,700,000 | 595,000 | Bartholomew
+  - Bladed Legs | 260 | 120 | 35 | 0 | 0 | 0 | 1,500,000 | 525,000 | Bartholomew
+============================================================
+Ben
+Purpose: Ben is a chill NPC located at Mushroom Alley.
+Items / lists on page:
+  - Ben
+  - Ben
+  - Statistics
+  - Gender | Male
+  - Location | (#5) Mushroom Alley
+============================================================
+Bert
+Purpose: Bert is an NPC in Craftman Falls who has the amazing (yet gross) ability to turn water warm and turn snow yellow. He is in his own personal swimming hole, and tells the player a tip on how to see important information regarding planted trees.
+Items / lists on page:
+  - Bert
+  - Bert
+  - Statistics
+  - Gender | Male
+  - Location | (#69) Craftman Falls
+============================================================
+Betty
+Purpose: Betty stands inside the Fishing Fort with Milton. She provides healing to the player, filling their HP and MP.
+Items / lists on page:
+  - Betty
+  - Betty
+  - Statistics
+  - Gender | Female
+  - Location | (#68) Fishing Fort
+  - Service | Healing
+============================================================
+Billbert
+Purpose: Billbert is an NPC who resides in Geraldo's Food. He issues the player a challenge to complete a puzzle by using single letters from other NPC's dialogues.
+Items / lists on page:
+  - Billbert
+  - Billbert
+  - Statistics
+  - Gender | Male
+  - Location | (#47) Geraldo's Food
+  - Mission | Complete Billbert's Puzzle
+============================================================
+Blaire
+Purpose: Blaire stands out in the wastelands, bored out of his mind. He tells some unbelievable stories.
+Items / lists on page:
+  - Blaire
+  - Blaire
+  - Statistics
+  - Gender | Male
+  - Location | (#43) Wastelands Entrance
+============================================================
+Bobby
+Purpose: Bobby is a crafter who will craft Beholder gear for the player.
+Items / lists on page:
+  - Bobby
+  - Bobby
+  - Statistics
+  - Gender | Male
+  - Location | (#52) Bartholomew's Shop
+  - Service | Shop
+  - Beholder Helmet
+  - Beholder Helmet
+  - Crafting cost: 590,000
+  - Puffer | Puffer x4
+  - Purple Sheet Wood | Purple Sheet Wood x2
+  - Beholder Armor
+  - Beholder Armor
+  - Crafting cost: 457,000
+  - Shiny Puffer | Shiny Puffer x1
+  - Purple Sheet Wood | Purple Sheet Wood x1
+  - Beholder Legs
+  - Beholder Legs
+  - Crafting cost: 358,000
+  - Shiny Puffer | Shiny Puffer x1
+  - Purple Sheet Wood | Purple Sheet Wood x1
+  - Stagnant Scum | Stagnant Scum x2
+  - Ultima
+  - Ultima
+  - Crafting cost: 20,000,000
+  - Hairloom | Hairloom x4
+  - Hertle | Hertle x4
+  - Lion Fish | Lion Fish x1
+  - Red Mushroom Cube | Red Mushroom Cube x3
+  - Chestnut Wood | Chestnut Wood x2
+  - Spellbound Wand
+  - Spellbound Wand
+  - Crafting cost: 13,000,000
+  - Puffer | Puffer x3
+  - Krimper | Krimper x2
+  - Shiny Beholder Guppy | Shiny Beholder Guppy x1
+  - Purple Sheet Wood | Purple Sheet Wood x1
+  - Spellbound Staff
+  - Spellbound Staff
+  - Crafting cost: 19,000,000
+  - Shiny Beholder Guppy | Shiny Beholder Guppy x2
+  - Purple Sheet Wood | Purple Sheet Wood x6
+============================================================
+Brad Anderson
+Purpose: Brad Anderson is one of the 3 Anderson boys. He advocates that stacking HP is the only thing a player needs to do in order to not be killed.
+Items / lists on page:
+  - Brad Anderson
+  - Brad Anderson
+  - Statistics
+  - Gender | Male
+  - Location | (#23) Anderson Family Home
+============================================================
+Brody
+Purpose: Brody is a young man located at Mushroom Village. He seems to repeat the word "dude".
+Items / lists on page:
+  - Brody
+  - Brody
+  - Statistics
+  - Gender | Male
+  - Location | (#13) Mushroom Village
+  - Mission | Get Brody a Garbage Can Lid
+============================================================
+Butch
+Purpose: Butch is a vendor who operates a shop at the Tropical Beach. He only sells Alarm Clocks that are used to report botters. He warns the player that misuse of the Alarm Clocks will result in disciplinary action if used inappropriately. He is one of the only two vendors in the game who do not sell armor or weapons (the second is Lewis at the Mushroom Library, who only sells books).
+Items / lists on page:
+  - This content is no longer ingame and was removed.  It is retained for historical purposes.  Please do not edit unless important information is missing.
+  - Butch
+  - Butch
+  - Statistics
+  - Gender | Male
+  - Location | (#7) Tropical Beach
+  - Service | Shop
+  - Item Name Test | Effect Test | price/Buy Test | price/Sell Test | Shop Test
+  - Alarm Clock | Use to report botters | $400 | $140 | Butch
+============================================================
+Carter
+Purpose: Carter is a vendor who operates a shop at Carter's Coconuts, a home shop in Mushroom Village . Carter's shop inventory is notable for containing a variety of coconut-based armor. He resides in his home shop (named after himself, and his fixation) with a young tempermental man named Gary . Gary complains to the player that Carter's craze over coconuts has lead to him ordering Gary to construct items made out of coconuts day in and day out, and that Carter has even grown a coconut tree inside his home. Carter no longer stands on his stack of boxes, but his dialogue hasn't changed
+Items / lists on page:
+  - Carter
+  - Carter
+  - Statistics
+  - Gender | Male
+  - Location | (#120) Carter's Coconuts
+  - Service | Shop
+  - Weapon Name Test | Level Test | Damage Test | Special Test | Reach Test | Two-Handed Test | price/Buy Test | price/Sell Test | Shop Test
+  - Wooden Bat | 5 | 11 - 23 | - | 3.1 | No | 720 | 251 | Carter
+  - Machete | 9 | 20 - 30 | - | 3 | No | 1,850 | 647 | Carter
+  - Rusty Scimitar | 12 | 24 - 34 | - | 3.2 | No | 2,700 | 944 | Carter
+  - Short Sword | 6 | 16 - 22 | - | 2.7 | No | 800 | 280 | Carter
+  - Sledgehammer | 11 | 21 - 46 | - | 3.4 | Yes | 2,800 | 979 | Carter
+  - Log Splitting Axe | 12 | 28 - 40 | - | 3.5 | Yes | 3,100 | 1,085 | Carter
+  - Pickaxe | 12 | 29 - 47 | - | 3.3 | Yes | 3,300 | 1,155 | Carter
+  - Leaf Bow | 3 | 3 - 8 | - | 100 | Yes | 900 | 315 | Carter
+  - Triple Leaf Bow | 8 | 8 - 14 | - | 100 | Yes | 2,000 | 700 | Carter
+  - Element Wand | 95 | 58 - 88 | - | 3.3 | No | 246,000 | 86,100 | Carter
+  - Element Staff | 100 | 99 - 121 | - | 4.9 | Yes | 273,000 | 95,550 | Carter
+  - Armor Name Test | Level Test | Defense Test | Power Test | Range Test | Magic Test | Artillery Test | price/Buy Test | price/Sell Test | Shop Test
+  - Half Coconut | 5 | 12 | 2 | 0 | 0 | 0 | 1,200 | 420 | Carter
+  - Coconut Helmet | 7 | 16 | 3 | 0 | 0 | 0 | 1,800 | 630 | Carter
+  - Suit | 5 | 9 | 1 | 0 | 1 | 0 | 620 | 217 | Carter
+  - Suit Pants | 4 | 9 | 1 | 0 | 0 | 0 | 610 | 213 | Carter
+  - Green Shoe | 2 | 3 | 0 | 2 | 1 | 0 | 490 | 171 | Carter
+  - Coconut Armor | 8 | 15 | 2 | 0 | 0 | 0 | 1,750 | 612 | Carter
+  - Coconut Knee Pads | 7 | 14 | 2 | 0 | 0 | 0 | 1,650 | 577 | Carter
+  - Coconut Leaves Helmet | 13 | 21 | 3 | 1 | 1 | 0 | 2,900 | 1,014 | Carter
+  - Archer Shirt | 5 | 10 | 0 | 3 | 1 | 0 | 1,700 | 595 | Carter
+  - Archer Pants | 5 | 10 | 0 | 0 | 3 | 0 | 1,600 | 560 | Carter
+  - Element Helmet | 123 | 70 | 6 | 0 | 43 | 0 | 439,000 | 153,650 | Carter
+  - Element Armor | 112 | 53 | 0 | 0 | 43 | 0 | 300,000 | 105,000 | Carter
+  - Element Legs | 106 | 49 | 0 | 0 | 39 | 0 | 280,000 | 98,000 | Carter
+  - Item Name Test | Effect Test | price/Buy Test | price/Sell Test | Shop Test
+  - Banana | Heals 100 MP and 20 HP | $35 | $12 | Carter
+  - Watermelon | Restores 200 HP and 50 MP | $120 | $42 | Carter
+  - Shield Name Test | Level Test | Defense Test | price/Buy Test | price/Sell Test | Shop Test
+  - Wood Scrap Shield | 7 | 17 | {{{price}}} | 0 | Carter
+============================================================
+Cassie
+Purpose: Cassie is a resident of Robo City. She offers the challenge to the player to give her 2 Pumpkin Helmet items.
+Items / lists on page:
+  - Cassie
+  - Cassie
+  - Statistics
+  - Gender | Female
+  - Location | (#42) Robo Lover's Home
+  - Mission | Get Cassie Pumpkin Helmets
+============================================================
+Chad
+Purpose: Chad stands around the High Greens making small talk with players that come visit the area.
+Items / lists on page:
+  - Chad
+  - Chad
+  - Statistics
+  - Gender | Male
+  - Location | (#4) High Greens
+============================================================
+Chance
+Purpose: Chance is a vendor who operates a shop in Pablo's House . He is one of the two shopkeepers in Pablo's home (along with Wallace ), and among the four people living in the home together.
+Items / lists on page:
+  - Chance
+  - Chance
+  - Statistics
+  - Gender | Male
+  - Location | Pablo's House ( #79 )
+  - Service | Shop
+  - Weapon Name Test | Level Test | Damage Test | Special Test | Reach Test | Two-Handed Test | price/Buy Test | price/Sell Test | Shop Test
+  - Winged Diamond Wand | 36 | 25 - 46 | - | 3.1 | No | 25,000 | 8,750 | Chance
+  - Natures Bow | 50 | 62 - 86 | - | 100 | Yes | 55,000 | 19,250 | Chance
+  - Heartstriker Bow | 54 | 65 - 88 | - | 100 | Yes | 80,000 | 28,000 | Chance
+  - Night Glow Bow | 58 | 68 - 91 | - | 100 | Yes | 98,000 | 34,300 | Chance
+  - Bat Wing Staff | 40 | 45 - 70 | - | 5 | Yes | 45,000 | 15,749 | Chance
+  - Armor Name Test | Level Test | Defense Test | Power Test | Range Test | Magic Test | Artillery Test | price/Buy Test | price/Sell Test | Shop Test
+  - Strong Full Helmet | 42 | 51 | 2 | 11 | 0 | 0 | 53,000 | 18,550 | Chance
+  - Wizard Hat Mask | 58 | 25 | 0 | 0 | 28 | 0 | 65,000 | 22,750 | Chance
+  - Enchanted Helmet | 65 | 31 | 1 | 1 | 30 | 0 | 90,000 | 31,499 | Chance
+  - Crusader Helmet | 65 | 76 | 16 | 1 | 0 | 0 | 100,000 | 35,000 | Chance
+  - Ancient Helmet | 70 | 80 | 17 | 1 | 2 | 0 | 135,000 | 47,250 | Chance
+  - Ancient Armor | 60 | 53 | 11 | 2 | 2 | 0 | 75,000 | 26,250 | Chance
+  - Ancient Legs | 56 | 46 | 9 | 1 | 2 | 0 | 65,000 | 22,750 | Chance
+  - Strong Armor | 39 | 35 | 3 | 17 | 1 | 0 | 46,000 | 16,099 | Chance
+  - Strong Legs | 37 | 29 | 3 | 14 | 1 | 0 | 38,000 | 13,300 | Chance
+  - Enchanted Armor | 44 | 28 | 0 | 1 | 22 | 0 | 40,000 | 14,000 | Chance
+  - Enchanted Legs | 40 | 23 | 0 | 1 | 17 | 0 | 33,000 | 11,550 | Chance
+  - Mushroom Helmet | 61 | 27 | 2 | 2 | 28 | 0 | 75,000 | 26,250 | Chance
+  - Chain Helmet | 74 | 84 | 19 | 0 | 0 | 0 | 160,000 | 56,000 | Chance
+  - Chain Armor | 64 | 57 | 13 | 0 | 0 | 0 | 95,000 | 33,250 | Chance
+  - Chain Legs | 61 | 50 | 11 | 0 | 0 | 0 | 82,000 | 28,699 | Chance
+  - Hybrid Helmet | 87 | 70 | 7 | 12 | 10 | 0 | 285,000 | 99,750 | Chance
+  - Skull Crusher Helmet | 145 | 126 | 36 | 0 | 0 | 0 | 700,000 | 244,999 | Chance
+  - Skull Crusher Armor | 133 | 95 | 30 | 0 | 0 | 0 | 550,000 | 192,500 | Chance
+  - Skull Crusher Legs | 127 | 84 | 23 | 0 | 0 | 0 | 435,000 | 152,250 | Chance
+============================================================
+Charles
+Purpose: Charles is the owner of the Mushroom Village Hotel. He provides rest for the weary free of charge. Talking to him will restore the player's HP and MP completely.
+Items / lists on page:
+  - Charles
+  - Charles
+  - Statistics
+  - Gender | Male
+  - Location | (#17) Mushroom Village Hotel
+  - Service | Healing
+============================================================
+Chipper
+Purpose: Chipper is a young man standing outside one of the PVP portals warning players that the area they are about to enter is very dangerous, as they can lose their money.
+Items / lists on page:
+  - Chipper
+  - Chipper
+  - Statistics
+  - Gender | Male
+  - Location | (#26) Arena Entrance
+============================================================
+Chris
+Purpose: Chris is a young man who is staying at the Mushroom Village Hotel and wants to watch TV but is frustrated due to the TV being broken.
+Items / lists on page:
+  - Chris
+  - Chris
+  - Statistics
+  - Gender | Male
+  - Location | (#17) Mushroom Village Hotel
+============================================================
+Christy
+Purpose: Christy is an NPC at Pet Adoption District . She is very enthusiastic about players adopting and taking care of them.
+Items / lists on page:
+  - Christy
+  - Christy
+  - Statistics
+  - Gender | Female
+  - Location | (#73) Pet Adoption District
+============================================================
+Chucky
+Purpose: Chucky is a member of E.V.I.L. He doesn't seem to know what E.V.I.L. stands for.
+Items / lists on page:
+  - Chucky
+  - Chucky
+  - Statistics
+  - Gender | Male
+  - Location | (#20) Haunted Woods
+============================================================
+Clark
+Purpose: Clark is a man standing in the Beach Stretch wishing he could meet a long lost warrior. They say he's very gullible.
+Items / lists on page:
+  - Clark
+  - Clark
+  - Statistics
+  - Gender | Male
+  - Location | (#60)Seaside Zone
+  - Mission | Look Like the Lost Warrior
+============================================================
+Cleveland
+Purpose: Cleveland is a young man located at Mushroom Village. He calls it "Mush Vill" for short and says that it sounds way cooler than "Mushroom Village".
+Items / lists on page:
+  - Cleveland
+  - Cleveland
+  - Statistics
+  - Gender | Male
+  - Location | (#13) Mushroom Village
+============================================================
+Craft-Man
+Purpose: Craft-man (Formerly known as Jerry) is an NPC located in Craftman Falls who offers crafting options for the player. He will craft armor for the players.
+Items / lists on page:
+  - Craft-Man
+  - File:Craft-Man.png
+  - Statistics
+  - Gender | Male
+  - Location | (#69) Craftman Falls
+  - Service | Shop
+  - Mithril Helmet
+  - Mithril Helmet
+  - Crafting cost: 5,600,000
+  - Blue Mushroom Cube | Blue Mushroom Cube x2
+  - Willow Wood | Willow Wood x4
+  - Robot Bar | Robot Bar x6
+  - Thorn Wood | Thorn Wood x6
+  - Iron Minnow | Iron Minnow x4
+  - Shiny Metal Guppy | Shiny Metal Guppy x2
+  - Phantom Hood
+  - Phantom Hood
+  - Crafting cost: 4,100,000
+  - Purple Sheet Wood | Purple Sheet Wood x3
+  - Jungle Wood | Jungle Wood x1
+  - Junk Wood | Junk Wood x2
+  - Dark Reaper | Dark Reaper x2
+  - Pumphin | Pumphin x2
+  - Divine Helmet
+  - Divine Helmet
+  - Crafting cost: 5,100,000
+  - Palm Tree Wood | Palm Tree Wood x4
+  - Red Mushroom Cube | Red Mushroom Cube x3
+  - Colored Wood | Colored Wood x6
+  - Stacked Wood | Stacked Wood x2
+  - Shiny Lion Fish | Shiny Lion Fish x1
+  - Mithril Armor
+  - Mithril Armor
+  - Crafting cost: 4,100,000
+  - Blue Mushroom Cube | Blue Mushroom Cube x3
+  - Willow Wood | Willow Wood x2
+  - Robot Bar | Robot Bar x4
+  - Thorn Wood | Thorn Wood x5
+  - Iron Minnow | Iron Minnow x3
+  - Metal Guppy | Metal Guppy x6
+  - Phantom Robe
+  - Phantom Robe
+  - Crafting cost: 3,900,000
+  - Purple Sheet Wood | Purple Sheet Wood x5
+  - Jungle Wood | Jungle Wood x4
+  - Junk Wood | Junk Wood x4
+  - Dark Reaper | Dark Reaper x3
+  - Pumphin | Pumphin x2
+  - Divine Armor
+  - Divine Armor
+  - Crafting cost: 3,800,000
+  - Palm Tree Wood | Palm Tree Wood x3
+  - Red Mushroom Cube | Red Mushroom Cube x5
+  - Colored Wood | Colored Wood x2
+  - Stacked Wood | Stacked Wood x4
+  - Lion Fish | Lion Fish x6
+  - Mithril Legs
+  - Mithril Legs
+  - Crafting cost: 4,700,000
+  - Blue Mushroom Cube | Blue Mushroom Cube x1
+  - Willow Wood | Willow Wood x7
+  - Robot Bar | Robot Bar x3
+  - Thorn Wood | Thorn Wood x4
+  - Shiny Iron Minnow | Shiny Iron Minnow x1
+  - Metal Guppy | Metal Guppy x4
+  - Phantom Pants
+  - Phantom Pants
+  - Crafting cost: 3,600,000
+  - Purple Sheet Wood | Purple Sheet Wood x10
+  - Jungle Wood | Jungle Wood x1
+  - Junk Wood | Junk Wood x2
+  - Dark Reaper | Dark Reaper x2
+  - Pumphin | Pumphin x2
+  - Divine Legs
+  - Divine Legs
+  - Crafting cost: 3,650,000
+  - Palm Tree Wood | Palm Tree Wood x1
+  - Red Mushroom Cube | Red Mushroom Cube x5
+  - Colored Wood | Colored Wood x7
+  - Stacked Wood | Stacked Wood x1
+  - Hairloom | Hairloom x3
+  - Hertle | Hertle x3
+============================================================
+Craftman
+Purpose: Not stated on wiki
+Items / lists on page:
+  - This content is no longer ingame and was removed with Patch 7.00 .  It is retained for historical purposes.  Please do not edit unless important information is missing.
+  - Craftman
+  - Craftman
+  - Statistics
+  - Gender | M maribujok
+  - Location | (#148) Long Dunjoun server 4
+  - Service | Displays
+  - Seed Name Test | Planting Locations Test | Logs Produced Test | price/Buy Test | price/Sell Test | Shop Test
+  - Palm Tree Seed | • Wooden Plains • Palm Forest • Heath's Training Ground • High Greens • Bouncer's Cave | Palm Tree Log | $100 | $35 | Craftman
+  - Purple Tree Seed | • Wastelands Entrance • Beholder Lookout • Kreetus's Lair | Purple Tree Log | $120 | $42 | Craftman
+  - Weeping Willow Seed | • Plant Swamp | Weeping Willow Log | $250 | $88 | Craftman
+  - Dead Tree Seed | • Haunted Woods | Dead Tree Log | $180 | $63 | Craftman
+  - Blue Mushroom Seed | • Blue Shroom Den • Mushroom Village • Shroom Passage • Mushroom Train Station | Blue Mushroom Log | $120 | $42 | Craftman
+  - Red Mushroom Seed | • Mushroom Alley • Mush Front | Red Mushroom Log | $100 | $35 | Craftman
+  - Goof Tree Seed | • Fairytale Woods • Fairyville | Goof Tree Log | $85 | $30 | Craftman
+  - Chestnut Tree Seed | • Arena Entrance • Sparring Ground • PVP Forest • GVG Woodlands | Chestnut Tree Log | $115 | $40 | Craftman
+  - Pine Tree Seed | • Deep Forest • Craftman Falls | Pine Tree Log | $135 | $47 | Craftman
+  - Jungle Tree Seed | • Carnelia's Woods • Lotus Eye Bog | Jungle Tree Log | $140 | $49 | Craftman
+  - Robot Tree Seed | • Robo City • Light Highway | Robot Tree Log | $140 | $49 | Craftman
+  - Tropical Tree Seed | • Petropolis • Elandra Island | Tropical Tree Log | $190 | $67 | Craftman
+  - Thorn Tree Seed | • Repguana Sanction | Thorn Tree Log | $300 | $105 | Craftman
+  - Snowy Tree Seed | • Cold Front • Snowy Flats | Snowy Tree Log | $170 | $60 | Craftman
+  - Along with Sales Man , he was the only NPC without an actual name.
+============================================================
+Dan
+Purpose: Dan is an NPC located in Heated Stones who offers crafting options for the player. He will craft armor and weapons for the players.
+Items / lists on page:
+  - Dan
+  - Dan
+  - Statistics
+  - Gender | Male
+  - Location | (#75) Heated Stones
+  - Service | Shop
+  - Mystical Tribal Legs
+  - Mystical Tribal Legs
+  - Crafting cost: 7,200,000
+  - Palm Tree Wood | Palm Tree Wood x3
+  - Jungle Wood | Jungle Wood x1
+  - Shiny Glopper | Shiny Glopper x1
+  - Coconut Fish | Coconut Fish x4
+  - Hydro Tech Legs
+  - Hydro Tech Legs
+  - Crafting cost: 7,000,000
+  - Blue Mushroom Cube | Blue Mushroom Cube x1
+  - Robot Bar | Robot Bar x3
+  - Snow Covered Wood | Snow Covered Wood x2
+  - Shroomer | Shroomer x3
+  - Shiny Peep Fish | Shiny Peep Fish x1
+  - Atomic Legs
+  - Atomic Legs
+  - Crafting cost: 7,100,000
+  - Maple Wood | Maple Wood x1
+  - Pine Block | Pine Block x5
+  - Willow Wood | Willow Wood x3
+  - Palm Tree Wood | Palm Tree Wood x1
+  - Dark Toad | Dark Toad x1
+  - Mystic Tribal Bow
+  - Mystic Tribal Bow
+  - Crafting cost: 7,100,000
+  - Palm Tree Wood | Palm Tree Wood x3
+  - Chestnut Wood | Chestnut Wood x1
+  - Colored Wood | Colored Wood x1
+  - Greenspot | Greenspot x5
+  - Clipper | Clipper x3
+  - Skull Bone Gun
+  - Skull Bone Gun
+  - Crafting cost: 9,050,000
+  - Junk Wood | Junk Wood x3
+  - Red Mushroom Cube | Red Mushroom Cube x1
+  - Pumphin | Pumphin x3
+  - Shiny Pootnick | Shiny Pootnick x1
+  - Furry Feen | Furry Feen x1
+  - Hydro Tech Wand
+  - Hydro Tech Wand
+  - Crafting cost: 5,900,000
+  - Blue Mushroom Cube | Blue Mushroom Cube x6
+  - Purple Sheet Wood | Purple Sheet Wood x3
+  - Puffer | Puffer x1
+  - Glowshine | Glowshine x2
+  - Hydro Tech Staff
+  - Hydro Tech Staff
+  - Crafting cost: 8,050,000
+  - Purple Sheet Wood | Purple Sheet Wood x2
+  - Snow Covered Wood | Snow Covered Wood x2
+  - Robot Bar | Robot Bar x4
+  - Subordinate | Subordinate x1
+  - Cyro Thorn Blade
+  - Cyro Thorn Blade
+  - Crafting cost: 7,500,000
+  - Shiny Ice Fish | Shiny Ice Fish x2
+  - Snow Covered Wood | Snow Covered Wood x4
+  - Cyro X Force
+  - Cyro X Force
+  - Crafting cost: 12,500,000
+  - Shiny Snow Fish | Shiny Snow Fish x2
+  - Robot Bar | Robot Bar x2
+  - Metal Guppy | Metal Guppy x1
+============================================================
+Daniel
+Purpose: Daniel is a young man who stands outside and explains how the Training Grounds PvP area works.
+Items / lists on page:
+  - Daniel
+  - Daniel
+  - Statistics
+  - Gender | Male
+  - Location | (#26) Arena Entrance
+============================================================
+Derek
+Purpose: Derek is a young man located in Blue Shroom Den who dares the player to reach an Energy level exceeding 9,000 believing he's unable to do so.
+Items / lists on page:
+  - Derek
+  - File:Derek.png
+  - Statistics
+  - Gender | Male
+  - Location | (#53) Blue Shroom Den
+  - Mission | Reach a High Energy Level
+============================================================
+Donald
+Purpose: Donald stands underwater in Aqualantis near the portal to Deep Ocean . He instructs the player how to use the pipes that are around Aqualantis.
+Items / lists on page:
+  - Donald
+  - Donald
+  - Statistics
+  - Gender | Male
+  - Location | (#64) Aqualantis
+============================================================
+Drew
+Purpose: Drew is an NPC who claims to be cool.
+Items / lists on page:
+  - Drew
+  - Drew
+  - Statistics
+  - Gender | Male
+  - Location | (#55) Mushroom Village
+============================================================
+Fredward
+Purpose: Fredward is a member of E.V.I.L. He wears a rusty scimitar and a stick. He is the only one who gives player money from completing a mission.
+Items / lists on page:
+  - Fredward
+  - Fredward
+  - Statistics
+  - Gender | Male
+  - Location | (#20) Haunted Woods
+  - Mission | Look Like a Black Hood
+============================================================
+Gary
+Purpose: Gary is a worker at Carter's Coconuts . It may be true that that he is not completely happy about his job and his boss Carter 's ideas. He is in the store but you can only buy items from Carter in the area.
+Items / lists on page:
+  - Gary
+  - Gary
+  - Statistics
+  - Gender | Male
+  - Location | (#16) Carter's Coconuts
+============================================================
+Gellius
+Purpose: Gellius is the creator of the Guild System.
+Items / lists on page:
+  - Gellius
+  - Gellius
+  - Statistics
+  - Gender | Male
+  - Location | (#15) The Guild House
+  - Service | Guild
+============================================================
+Geraldo
+Purpose: Geraldo is the seller of all the types of food available in Helmet Heroes.
+Items / lists on page:
+  - Geraldo
+  - Geraldo
+  - Statistics
+  - Gender | Male
+  - Location | (#74) Geraldo's Food
+  - Service | Shop
+  - Food Name Test | Effect Test | price/Buy Test | price/Sell Test | Shop Test
+  - Apple | Restores 50 HP | $50 | $18 | Geraldo
+  - Banana | Restores 20 HP and 100 MP | $35 | $12 | Geraldo , Carter
+  - Watermelon | Restores 200 HP and 50 MP | $120 | $42 | Carter , Geraldo
+  - Turkey | Restores 400 HP and 100 MP | $300 | $105 | Geraldo
+  - Armor Name Test | Level Test | Defense Test | Power Test | Range Test | Magic Test | Artillery Test | price/Buy Test | price/Sell Test | Shop Test
+  - Eye Patch | 1 | 1 | 0 | 0 | 0 | 1 | 120 | 42 | Geraldo
+  - Cowboy Knight Legs | 44 | 30 | 3 | 0 | 0 | 18 | 42,000 | 14,699 | Geraldo
+  - Cowboy Knight Armor | 45 | 32 | 5 | 0 | 0 | 19 | 44,000 | 15,399 | Geraldo
+  - Chemical Armor | 75 | 35 | 0 | 2 | 0 | 25 | 72,000 | 25,200 | Geraldo
+  - Chemical Legs | 75 | 34 | 0 | 2 | 0 | 23 | 70,000 | 24,500 | Geraldo
+  - Valor Legs | 115 | 54 | 0 | 0 | 0 | 38 | 305,000 | 106,750 | Geraldo
+  - Valor Armor | 116 | 56 | 0 | 0 | 0 | 40 | 315,000 | 110,250 | Geraldo
+  - Valor Helmet | 144 | 78 | 4 | 0 | 0 | 43 | 520,000 | 182,000 | Geraldo
+  - Pirate Armor Legs | 208 | 75 | 4 | 0 | 0 | 43 | 950,000 | 332,500 | Geraldo
+  - Pirate Armor | 210 | 76 | 4 | 0 | 0 | 45 | 1,000,000 | 350,000 | Geraldo
+  - Pirate Helmet | 232 | 97 | 6 | 0 | 0 | 48 | 1,250,000 | 437,500 | Geraldo
+============================================================
+Gordon
+Purpose: Gordon is a man in Windmill Top who desperately wants to be a melon farmer. He asks the player if they could collect 6 Watermelon items for him so that he can start a farm.
+Items / lists on page:
+  - Gordon
+  - Gordon
+  - Statistics
+  - Gender | Male
+  - Location | (#10) Windmill Top
+  - Mission | Get Gordon Watermelon
+============================================================
+Hambone
+Purpose: Hambone is a young man located at Mushroom Village. He says that he is too poor and hungry to get food for himself.
+Items / lists on page:
+  - Hambone
+  - Hambone
+  - Statistics
+  - Gender | Male
+  - Location | (#13) Mushroom Village
+  - Mission | Get Hambone Apples
+============================================================
+Hamlet
+Purpose: Hamlet is an NPC located in Toxic Jungle who offers crafting several high level equipment for the player.
+He foreshadows Kraken drops, mentioning the danger Acid poses, as well as how handy using it to cover your weapons Two Hand Acid Blade - Acidic Sword is.
+Items / lists on page:
+  - Hamlet
+  - File:Hamlet.png
+  - Statistics
+  - Gender | Male
+  - Location | (#136) Toxic Jungle
+  - Service | Shop
+  - Ghillie Helmet
+  - Ghillie Helmet
+  - Crafting cost: 17,000,000
+  - Pumpkin Shell Fish | Pumpkin Shell Fish x4
+  - Maple Wood | Maple Wood x2
+  - Stacked Wood | Stacked Wood x3
+  - Ultra Helmet
+  - Ultra Helmet
+  - Crafting cost: 19,000,000
+  - Shiny Lion Fish | Shiny Lion Fish x2
+  - Palm Tree Wood | Palm Tree Wood x3
+  - Ghillie Armor
+  - Ghillie Armor
+  - Crafting cost: 19,500,000
+  - Shiny Plant Bacteria | Shiny Plant Bacteria x1
+  - Lava Reef Fish | Lava Reef Fish x2
+  - Palm Tree Wood | Palm Tree Wood x5
+  - Ultra Armor
+  - Ultra Armor
+  - Crafting cost: 20,000,000
+  - Shiny Pootnick | Shiny Pootnick x2
+  - Snow Covered Wood | Snow Covered Wood x1
+  - Ghillie Legs
+  - Ghillie Legs
+  - Crafting cost: 15,800,000
+  - Plant Bacteria | Plant Bacteria x3
+  - Shiny Greenspot | Shiny Greenspot x2
+  - Palm Tree Wood | Palm Tree Wood x5
+  - Ultra Legs
+  - Ultra Legs
+  - Crafting cost: 16,200,000
+  - Beholder Guppy | Beholder Guppy x2
+  - Krimper | Krimper x2
+  - Snow Covered Wood | Snow Covered Wood x2
+  - Thorn Wood | Thorn Wood x1
+  - Wrangler Legs
+  - Wrangler Legs
+  - Crafting cost: 16,200,000
+  - Beholder Guppy | Beholder Guppy x2
+  - Krimper | Krimper x2
+  - Snow Covered Wood | Snow Covered Wood x2
+  - Thorn Wood | Thorn Wood x1
+  - Ghillie Bow
+  - Ghillie Bow
+  - Crafting cost: 17,000,000
+  - Sliver | Sliver x8
+  - Plant Fungus | Plant Fungus x2
+  - Coconut Fish | Coconut Fish x1
+  - Plant Bacteria | Plant Bacteria x1
+  - Clipper | Clipper x1
+  - Ultra Scimitar
+  - Ultra Scimitar
+  - Crafting cost: 17,000,000
+  - Pootnick | Pootnick x6
+  - Snow Covered Wood | Snow Covered Wood x4
+  - Shiny Hairloom | Shiny Hairloom x1
+  - Chestnut Wood | Chestnut Wood x3
+  - Colored Wood | Colored Wood x2
+============================================================
+Heath
+Purpose: Heath is a healer who restores player HP and MP at Heath's Training Ground. Heath's Training Ground is presumably named after Heath himself.
+Items / lists on page:
+  - Heath
+  - Heath
+  - Statistics
+  - Gender | Male
+  - Location | (#3) Heath's Training Ground
+  - Service | Healing
+============================================================
+Howard
+Purpose: Howard is a young man who stands outside the Guild vs. Guild area, explaining how GvG works to players.
+Items / lists on page:
+  - Howard
+  - Howard
+  - Statistics
+  - Gender | Male
+  - Location | (#26) Arena Entrance
+============================================================
+Hubert
+Purpose: Hubert is an NPC located in Heated Stones who offers crafting options for the player. He will craft armor for the players.
+Items / lists on page:
+  - Hubert
+  - Hubert
+  - Statistics
+  - Gender | Male
+  - Location | (#75) Heated Stones
+  - Service | Shop
+  - Cyro Helmet
+  - Cyro Helmet
+  - Crafting cost: 9,400,000
+  - Ice Fish | Ice Fish x5
+  - Robot Bar | Robot Bar x4
+  - Snow Fish | Snow Fish x4
+  - Snow Covered Wood | Snow Covered Wood x4
+  - Mystical Tribal Mask
+  - Mystical Tribal Mask
+  - Crafting cost: 8,200,000
+  - Palm Tree Wood | Palm Tree Wood x2
+  - Shiny Sliver | Shiny Sliver x1
+  - Greenspot | Greenspot x3
+  - Clipper | Clipper x5
+  - Maple Wood | Maple Wood x1
+  - Colored Wood | Colored Wood x2
+  - Hydro Tech Helmet
+  - Hydro Tech Helmet
+  - Crafting cost: 8,800,000
+  - Blue Mushroom Cube | Blue Mushroom Cube x6
+  - Robot Bar | Robot Bar x1
+  - Stacked Wood | Stacked Wood x1
+  - Shiny Stagnant Scum | Shiny Stagnant Scum x1
+  - Shroom Serpent | Shroom Serpent x5
+  - Atomic Helmet
+  - Atomic Helmet
+  - Crafting cost: 7,300,000
+  - Maple Wood | Maple Wood x3
+  - Chestnut Wood | Chestnut Wood x2
+  - Red Mushroom Cube | Red Mushroom Cube x3
+  - Shiny Root Fish | Shiny Root Fish x1
+  - Pumpkin Shell Fish | Pumpkin Shell Fish x1
+  - Lava Spud | Lava Spud x2
+  - Cyro Armor
+  - Cyro Armor
+  - Crafting cost: 8,100,000
+  - Shiny Ice Fish | Shiny Ice Fish x2
+  - Snow Fish | Snow Fish x6
+  - Snow Covered Wood | Snow Covered Wood x3
+  - Chestnut Wood | Chestnut Wood x1
+  - Mystical Tribal Armor
+  - Mystical Tribal Armor
+  - Crafting cost: 7,650,000
+  - Palm Tree Wood | Palm Tree Wood x1
+  - Jungle Wood | Jungle Wood x3
+  - Colored Wood | Colored Wood x4
+  - Plant Bacteria | Plant Bacteria x9
+  - Hydro Tech Suit
+  - Hydro Tech Suit
+  - Crafting cost: 7,250,000
+  - Blue Mushroom Cube | Blue Mushroom Cube x3
+  - Pine Block | Pine Block x1
+  - Robot Bar | Robot Bar x2
+  - Mufungi | Mufungi x4
+  - Iron Minnow | Iron Minnow x3
+  - Atomic Suit
+  - Atomic Suit
+  - Crafting cost: 6,900,000
+  - Maple Wood | Maple Wood x2
+  - Red Mushroom Cube | Red Mushroom Cube x2
+  - Junk Wood | Junk Wood x2
+  - Lava Reef Fish | Lava Reef Fish x2
+  - Shiny Spud | Shiny Spud x1
+  - Cyro Legs
+  - Cyro Legs
+  - Crafting cost: 7,700,000
+  - Ice Fish | Ice Fish x6
+  - Snow Fish | Snow Fish x1
+  - Snow Covered Wood | Snow Covered Wood x1
+  - Pine Block | Pine Block x2
+============================================================
+Jim Sanders
+Purpose: Jim Sanders is a young man at High Greens. He offers the player the mission "Get Jim Sanders Some Gear". Jim Sanders tells the player that he wishes he had a Sickle , so that people would fear him and take him seriously, prompting the mission "Get Jim Sanders Some Gear". Once the player provides Jim with a sickle, Jim thanks the player and says that the world will fear him. Unlike the similar mission "Get Brody A Garbage Can Lid" where the player must get an item for an NPC, Jim Sanders cannot be seen wielding the sickle once the mission is completed, whereas Brody can be seen wielding a Garbage Can Lid once his mission is completed.
+Items / lists on page:
+  - Jim Sanders
+  - Jim Sanders
+  - Statistics
+  - Gender | Male
+  - Location | (#2) Palm Forest
+  - Mission | Get Jim Sanders Some Gear
+============================================================
+Jimmy
+Purpose: Jimmy stands watch in Cold Front for any player who takes on his challenge. He asks the player to find the 2 pieces of graffiti he has done around the world, and the player must equip the two items pictured to complete his challenge.
+Items / lists on page:
+  - Jimmy
+  - Jimmy
+  - Statistics
+  - Gender | Male
+  - Location | Cold Front ( #81 )
+  - Mission | Solve Jimmy's Puzzle
+============================================================
+Joshua
+Purpose: Joshua is a young man located at High Greens. He asks the player to fill up their Hero-Pedia and show it to him when it's full.
+Items / lists on page:
+  - Joshua
+  - Joshua
+  - Statistics
+  - Gender | Male
+  - Location | (#4) High Greens
+  - Mission | Show Joshua All Enemies
+============================================================
+Keith
+Purpose: Keith is a member of E.V.I.L. He tells you that he is going to pinch anyone who dislikes their hideout.
+Items / lists on page:
+  - Keith
+  - Keith
+  - Statistics
+  - Gender | Male
+  - Location | (#20) Haunted Woods
+============================================================
+Kyle Anderson
+Purpose: Kyle Anderson is one of the 3 Anderson brothers. Kyle advocates that defense shouldn't be built, and that instead offense should be focused on. His house can be found in Fairyville .
+Items / lists on page:
+  - Kyle Anderson
+  - Kyle Anderson
+  - Statistics
+  - Gender | Male
+  - Location | (#23) Anderson Family Home
+============================================================
+Lamar
+Purpose: Lamar stands under and umbrella in Aqualantis. If spoken to, he will give the player a challenge to catch every type of fish in the game.
+Items / lists on page:
+  - Lamar
+  - Lamar
+  - Statistics
+  - Gender | Male
+  - Location | (#64) Aqualantis
+  - Mission | Catch Every Fish
+============================================================
+Larry
+Purpose: Larry is a resident of Robo City. His house is a common hangout for many Helmet Heroes players.
+Items / lists on page:
+  - Larry
+  - Larry
+  - Statistics
+  - Gender | Male
+  - Location | (#41) Larry's House
+============================================================
+Lewis
+Purpose: Lewis is a vendor who operates a shop at the Mushroom Library. He sells Books that can enhance each of the players stats for 55,000 gold each. He is one of the only two vendors in the game who do not sell armor or weapons (the second is Butch at Tropical Beach, who only sells Alarm Clocks ).
+Items / lists on page:
+  - Lewis
+  - Lewis
+  - Statistics
+  - Gender | Male
+  - Location | (#18) Mushroom Library
+  - Service | Shop
+  - Book Name Test | Effect Test | price/Buy Test | price/Sell Test | Shop Test
+  - Book of Power | Add 1 to Strength | $55000 | $19250 | Lewis
+  - Book of Magic | Add 1 to Magic | $55000 | $19250 | Lewis
+  - Book of Range | Add 1 to Range | $55000 | $19250 | Lewis
+  - Book of Artillery | Add 1 to Artillery | $55000 | $19250 | Lewis
+  - Book of Dexterity | Add 1 to Dexterity | $55000 | $19250 | Lewis
+  - Book of Health | Add 10 to HP | $55000 | $19250 | Lewis
+  - Book of MP | Add 10 to MP | $55000 | $19250 | Lewis
+  - Book of Defense | Add 1 to Defense | $55000 | $19250 | Lewis
+  - Book of Skill | Add 1 Skill Point | $210000 | $73500 | Lewis
+============================================================
+Lottery Man
+Purpose: The Lottery Man is an NPC standing next to the shop in Snowy Flats that allows you to purchase coin entries for $10,000 each and ticket entries for 1 ticket each. These increase the jackpots listed on the display board. Buying more entries both increases the jackpot, and gives the player a greater chance of winning.
+Items / lists on page:
+  - Lottery Man
+  - Lottery Man
+  - Statistics
+  - Gender | Male
+  - Location | (#33) Snowy Flats
+  - Service | Shop
+============================================================
+Mad Ricky
+Purpose: Mad Ricky is the boss of the Black Hood Cult, located in Haunted Woods. He is mentioned in parts of the linear story quest, but is never actually present in the game as an NPC. He is mentioned by William at the start of the game, as well as Mystic when approached in Haunted Woods. Mystic lets the player know that Mad Ricky is not at the Black Hood Cult's hideout, but says nothing else about him. According to William, Mad Ricky has an army of Green Bouncers , and they have been known to chop down the forests near Wooden Plains.
+Items / lists on page:
+  - Mad Ricky
+  - Mad Ricky
+  - Statistics
+  - Gender | Male
+  - Location | N/A
+  - Service | N/A
+  - Mission | N/A
+============================================================
+Margret
+Purpose: Margret is the nurse stationed at Snowy Flats. She will completely refill the HP and MP of the player.
+Items / lists on page:
+  - Margret
+  - Margret
+  - Statistics
+  - Gender | Female
+  - Location | (#33) Snowy Flats
+  - Service | Healing
+============================================================
+Markus
+Purpose: Butch is a vendor who operates a shop on the 2nd floor of the Pet Building in Petropolis. He sells 5 Stage 1 pets for the player to purchase.
+Items / lists on page:
+  - Markus
+  - Markus
+  - Statistics
+  - Gender | Male
+  - Location | (#54) Pet Building Level 2
+  - Service | Shop
+  - Pet Name Test | Health Test | Power Test | Dexterity Test | Defense Test | Price Test | Modes Test
+  - Ritardo | 28 | 7 | 1 | 3 | $280000 | Full extreme power attack mode Full power attack mode Full attack mode
+  - Ozich | 14 | 7 | 5 | 2 | $300000 | Increase player dex mode Quick attack mode Full attack mode
+  - Topper | 18 | 3 | 3 | 2 | $187500 | Full attack mode Booster mode Half defensive mode half attack mode
+  - Bunyan | 15 | 6 | 2 | 5 | $275000 | Full on defensive mode Half defensive mode half attack mode Booster mode
+  - Quackster | 19 | 2 | 4 | 1 | $180000 | Increase player dex mode half coin pickup and 75% attack mode Increase luck mode
+============================================================
+Martin
+Purpose: Martin is a resident in Petropolis residing on the 2nd floor of the Pet Helmet Shop.
+Items / lists on page:
+  - Martin
+  - Martin
+  - Statistics
+  - Gender | Male
+  - Location | (#51) Pet Helmet Shop 2nd Floor
+============================================================
+Maxwell
+Purpose: Maxwell is a resident of Robo City who stands near the entrance to welcome the players to the city.
+Items / lists on page:
+  - Maxwell
+  - Maxwell
+  - Statistics
+  - Gender | Male
+  - Location | (#38) Robo City
+============================================================
+Michael
+Purpose: Michael is a young lad standing in Windmill Top warning players that stronger enemies are in the next area. He hopes to be strong enough one day to take them on.
+Items / lists on page:
+  - Michael
+  - Michael
+  - Statistics
+  - Gender | Male
+  - Location | (#10) Windmill Top
+============================================================
+Milton
+Purpose: Milton runs the Fishing shop in Aqualantis. He will sell you fishing poles so you can catch fish around the world of Helmet Heroes.
+Items / lists on page:
+  - Milton
+  - Milton
+  - Statistics
+  - Gender | Male
+  - Location | (#92) Fishing Fort
+  - Service | Shop
+  - Weapon Name Test | Level Test | Damage Test | Special Test | Reach Test | Two-Handed Test | price/Buy Test | price/Sell Test | Shop Test
+  - Fishing Pole | 4 | 11 - 16 | - | 4.1 | Yes | 700 | 244 | Milton
+============================================================
+Mitchell
+Purpose: Mitchell is an NPC from Snowy Flats who you can infer that he is rich enough for two turns on the item slot machine. Even though he says he won a magnesium helmet and demon's furry from it, his equips are Red Beanie , a Green Shirt , Chainmail Legs , Short Sword and a Stick . These following items aren't good for later game, but the red beanie and green shirt are for the wintery weather.
+Items / lists on page:
+  - Mitchell
+  - Mitchell
+  - Statistics
+  - Gender | Male
+  - Location | (#33) Snowy Flats
+  - Service | None
+============================================================
+Mizon
+Purpose: Mizon is the Black Hood member that was causing trouble when you first joined the adventure of Helmet Heroes. He's the one you've been searching for this whole time, if only you could find the Black Hood cult's hideout...
+Items / lists on page:
+  - Mizon
+  - Mizon
+  - Statistics
+  - Gender | Male
+  - Location | (#3) Heath's Training Ground
+  - Mission | The Black Hooded Hatchet & Find the Cult's Hideout
+============================================================
+Mystic
+Purpose: Mystic is a member of E.V.I.L. He said that he can chill all the day at their clubhouse. Mystic is also notable for mentioning Mad Ricky , since this is only one of two references to Mad Ricky being present in the game (The other reference is by William who tells player that Mad Ricky and his Green Bouncers were coming back to Wooden Plains to chop down the forest again.).
+Items / lists on page:
+  - Mystic
+  - Mystic
+  - Statistics
+  - Gender | Male
+  - Location | (#20) Haunted Woods
+============================================================
+Ned
+Purpose: Ned is an NPC located in Craftman Falls standing at the top of a large waterfall. He tells the player all the important information about trees, including planting, growth stages, and how to chop them down.
+Items / lists on page:
+  - Ned
+  - Ned
+  - Statistics
+  - Gender | Male
+  - Location | (#69) Craftman Falls
+============================================================
+Nicolas
+Purpose: Nicolas is a vendor who operates a shop on the 2nd floor of the Pet Building in Petropolis. He sells 6 Stage 1 pets for the player to purchase.
+Items / lists on page:
+  - Nicolas
+  - Nicolas
+  - Statistics
+  - Gender | Male
+  - Location | (#54) Pet Building Level 2
+  - Service | Shop
+  - Pet Name Test | Health Test | Power Test | Dexterity Test | Defense Test | Price Test | Modes Test
+  - Roblost | 13 | 3 | 4 | 6 | $305000 | Full power attack mode Full attack mode Full on defensive mode
+  - Pumpman | 12 | 2 | 2 | 4 | $175000 | Full on defensive mode Full on defensive mode half attack mode Full attack mode
+  - Chippy | 19 | 3 | 4 | 2 | $200000 | Full attack mode 25% pick up 75% attack Increase luck mode
+  - Thumper | 15 | 3 | 5 | 2 | $195000 | Quick attack mode Full loot mode Half coin pickup and 75% attack mode
+  - Nooter | 30 | 4 | 4 | 3 | $362500 | Full attack mode Booster mode Increase player dex mode
+  - Gobloid | 11 | 2 | 6 | 1 | $180000 | Full power attack mode Increase luck mode Full attack mode
+============================================================
+Pablo
+Purpose: Pablo is an NPC who gives you a mission to recieve a Monster Skull for him. Pablo wants this so he can display it in his house. Assumingly, Pablo's House is either a hotel, or the other NPCs in it are his siblings ( Chance , Wallace , and Tanya .)
+Items / lists on page:
+  - Pablo
+  - Pablo
+  - Statistics
+  - Gender | Male
+  - Location | (#31) Pablo's House
+  - Mission | Get Pablo a Monster Skull
+============================================================
+Patrick
+Purpose: Patrick is a resident of Petropolis who released his pet Tebra, and has become saddened by it. He issues the player a challenge to ride a mount and show him.
+Items / lists on page:
+  - Patrick
+  - Patrick
+  - Statistics
+  - Gender | Male
+  - Location | (#48) Petropolis
+  - Mission | Ride a Pet
+============================================================
+Philbert
+Purpose: Philbert is an NPC who resides in Lavastone Trench . He issues the player a challenge to complete a puzzle by seeking out NPC's, and wear the same shirt as them.
+Items / lists on page:
+  - Philbert
+  - File:Philbert.png
+  - Statistics
+  - Gender | Male
+  - Location | (#74) Lavastone Trench
+  - Mission | Solve Philbert's Riddle
+============================================================
+R.J.
+Purpose: R.J. is an NPC located at Hall of Fame. He tells you about the billboards.
+Items / lists on page:
+  - This content is no longer ingame and was removed with Patch 7.81 .  It is retained for historical purposes.  Please do not edit unless important information is missing.
+  - R.J.
+  - R.J.
+  - Statistics
+  - Gender | Male
+  - Location | (#37) Hall of Fame
+============================================================
+Ralph
+Purpose: Ralph is a young man at Wooden Plains, who welcomes the player to the world of Helmet Heroes. He offers advice on being wary of monsters, and interacting with other players in the game.
+Items / lists on page:
+  - Ralph
+  - Ralph
+  - Statistics
+  - Gender | Male
+  - Location | (#1) Wooden Plains
+============================================================
+Rebecca
+Purpose: Rebecca is the healer in Viper's Shop. She will heal you to full HP and MP.
+Items / lists on page:
+  - Rebecca
+  - Rebecca
+  - Statistics
+  - Gender | Female
+  - Location | (#40) Viper's Shop
+  - Service | Heal
+============================================================
+Ricardo
+Purpose: Ricardo is a vendor who operates the shop at the Ricardo's House. He sells a myriad of wepons, armor, and helmets at medium-high to high level.
+Items / lists on page:
+  - Ricardo
+  - Ricardo
+  - Statistics
+  - Gender | Male
+  - Location | (#50) Ricardo's House
+  - Service | Shop
+  - Weapon Name Test | Level Test | Damage Test | Special Test | Reach Test | Two-Handed Test | price/Buy Test | price/Sell Test | Shop Test
+  - Harpoon Bow | 128 | 102-133 | - | 100 | Yes | 445,000 | 155,750 | Ricardo
+  - XM8 Rifle | 100 | 44-58 | 300 | 70 | Yes | 274,000 | 95,900 | Ricardo
+  - Machine Gun | 111 | 39-50 | 360 | 70 | Yes | 350,000 | 122,499 | Ricardo
+  - Bazooka | 170 | 141-168 | 120 | 70 | Yes | 650,000 | 227,500 | Ricardo
+  - Rayon Gun | 190 | 80-97 | 225 | 70 | Yes | 850,000 | 297,500 | Ricardo
+  - Chaingun | 128 | 33-41 | 450 | 70 | Yes | 420,000 | 147,000 | Ricardo
+  - Analytic Wand | 109 | 65-96 | - | 3.4 | No | 305,000 | 106,750 | Ricardo
+  - Analytic Staff | 117 | 114-140 | - | 4.6 | Yes | 360,000 | 125,999 | Ricardo
+  - Serpent Wand | 138 | 72-104 | - | 3.5 | No | 385,000 | 134,750 | Ricardo
+  - Serpent Staff | 142 | 133-161 | - | 4.3 | Yes | 443,000 | 155,050 | Ricardo
+  - Acidic Sword | 164 | 128-171 | - | 4.2 | No | 440,000 | 154,000 | Ricardo
+  - Two Hand Acid Blade | 172 | 215-275 | - | 5.2 | Yes | 700,000 | 244,999 | Ricardo
+  - Thors Hammer | 175 | 186-270 | Shock Damage +23 | 4.4 | Yes | 750,000 | 262,500 | Ricardo
+  - Armor Name Test | Level Test | Defense Test | Power Test | Range Test | Magic Test | Artillery Test | price/Buy Test | price/Sell Test | Shop Test
+  - Deep Sea Helmet | 47 | 64 | 6 | 0 | 0 | 0 | 32,000 | 11,200 | Ricardo
+  - Earth Helmet | 135 | 93 | 0 | 35 | 0 | 0 | 505,000 | 176,750 | Ricardo
+  - Analytic Helmet | 142 | 74 | 0 | 0 | 45 | 0 | 510,000 | 178,500 | Ricardo
+  - Serpent Helmet | 185 | 81 | 13 | 2 | 47 | 0 | 700,000 | 244,999 | Ricardo
+  - Titanium Helmet | 168 | 134 | 38 | 0 | 2 | 0 | 835,000 | 292,250 | Ricardo
+  - Titanium Armor | 155 | 102 | 31 | 0 | 1 | 0 | 645,000 | 225,750 | Ricardo
+  - Titanium Legs | 154 | 89 | 24 | 0 | 0 | 0 | 525,000 | 183,750 | Ricardo
+  - Earth Armor | 138 | 74 | 0 | 38 | 0 | 0 | 460,000 | 161,000 | Ricardo
+  - Earth Legs | 144 | 69 | 0 | 33 | 0 | 0 | 435,000 | 152,250 | Ricardo
+  - Analytic Armor | 135 | 57 | 0 | 0 | 44 | 0 | 375,000 | 131,250 | Ricardo
+  - Analytic Legs | 138 | 54 | 0 | 0 | 40 | 0 | 357,000 | 124,949 | Ricardo
+  - Serpent Armor | 180 | 64 | 6 | 2 | 45 | 0 | 550,000 | 192,500 | Ricardo
+  - Serpent Legs | 174 | 60 | 6 | 2 | 41 | 0 | 470,000 | 164,500 | Ricardo
+  - Acidic Helmet | 185 | 142 | 43 | 3 | 0 | 0 | 1,050,000 | 367,500 | Ricardo
+  - Acidic Armor | 186 | 110 | 35 | 2 | 0 | 0 | 800,000 | 280,000 | Ricardo
+  - Acidic Legs | 185 | 96 | 27 | 3 | 0 | 0 | 650,000 | 227,500 | Ricardo
+  - Shield Name Test | Level Test | Defense Test | price/Buy Test | price/Sell Test | Shop Test
+  - Acid Shield | 154 | 130 | 460,000 | 161,000 | Ricardo
+============================================================
+Rita
+Purpose: Rita is a vendor who operates a shop that sells "girl equipment" at Windy Ridge. Prior to Patch 2.66 , Sunflower Way was only an area for grinding Orange Crazy and for giving Gordon six watermelons for the "Get Gordon Watermelon" mission. Rita was introduced in Patch 2.66 as a vendor that specializes in selling fashionable and/or functional equipment for girl characters to use, making Sunflower Way a bit more popular.
+Items / lists on page:
+  - Rita
+  - Rita
+  - Statistics
+  - Gender | Female
+  - Location | Windy Ridge #20
+  - Service | Shop
+  - Item Name Test | Level Test | Damage Test | Special Test | Reach Test | Two-Handed Test | price/Buy Test | price/Sell Test | Shop Test
+  - Umbrella | 8 | 10 - 32 | - | 3.8 | No | 1,800 | 630 | Rita
+  - Shield Name Test | Level Test | Defense Test | price/Buy Test | price/Sell Test | Shop Test
+  - Crystal Heart Shield | 37 | 56 | 29,000 | 10,150 | Rita
+  - Item Name Test | Level Test | Defense Test | Power Test | Range Test | Magic Test | Artillery Test | price/Buy Test | price/Sell Test | Shop Test
+  - Hair Flower | 1 | 1 | 0 | 1 | 1 | 0 | 70 | 24 | Rita
+  - Charm Hat | 38 | 14 | 0 | 4 | 6 | 0 | 15,000 | 5,250 | Rita
+  - Cat Hat | 25 | 18 | 3 | 7 | 3 | 0 | 6,000 | 2,100 | Rita
+  - Ballerina Outfit | 12 | 13 | 0 | 3 | 4 | 0 | 5,400 | 1,889 | Rita
+  - Metal Ballerina Outfit | 34 | 38 | 4 | 5 | 9 | 0 | 16,000 | 5,600 | Rita
+  - Ballerina Stockings | 1 | 4 | 0 | 1 | 2 | 0 | 320 | 112 | Rita
+  - Metal Ballerina Legs | 31 | 33 | 3 | 4 | 8 | 0 | 14,000 | 4,900 | Rita
+  - Metal Cat Helmet | 35 | 53 | 2 | 0 | 6 | 0 | 21,000 | 7,349 | Rita
+  - Pink Crystal Helmet | 77 | 50 | 3 | 4 | 23 | 0 | 170,000 | 59,499 | Rita
+  - Pink Crystal Armor | 63 | 40 | 4 | 2 | 26 | 0 | 80,000 | 28,000 | Rita
+  - Pink Crystal Legs | 60 | 37 | 3 | 2 | 24 | 0 | 71,000 | 24,850 | Rita
+============================================================
+Ron Anderson
+Purpose: Ron Anderson is one of the 3 Anderson boys. He advocates that a balanced offense and defense is the best way to go, compared to stacking in either direction.
+Items / lists on page:
+  - Ron Anderson
+  - Ron Anderson
+  - Statistics
+  - Gender | Male
+  - Location | (#23) Anderson Family Home
+============================================================
+Ronald
+Purpose: Ronald is a young man in Wooden Plains. He is the second character to speak to the player upon starting the game, and provides the player with their first mission, " The Black Hood Hatchet ". It is assumed that he is friends with William and the player.
+Items / lists on page:
+  - Ronald
+  - Ronald
+  - Statistics
+  - Gender | MaxyPressko
+  - Location | (#1) Wooden Plains
+  - Mission | The Black Hood Hatchet
+============================================================
+Sales Man
+Purpose: Sales Man is a vendor who operates a shop at Heath's Corner Sales Man sells beginner gear to new players, most notably the Small Bow (the cheapest and weakest bow) and a variety of beginner's melee equipment. He sells no magic equipment. Sales Man is the only NPC in the game who does not have an actual name.
+Items / lists on page:
+  - Sales Man
+  - Sales Man
+  - Statistics
+  - Gender | Male
+  - Location | Heath's Training Ground ( #7 )
+  - Service | Shop
+  - Weapon Name Test | Level Test | Damage Test | Special Test | Reach Test | Two-Handed Test | price/Buy Test | price/Sell Test | Shop Test
+  - Red Plastic Sword | 1 | 5 - 9 | - | 2.6 | No | 110 | 38 | Sales Man
+  - Blue Plastic Sword | 2 | 7 - 11 | - | 3.2 | No | 170 | 59 | Sales Man
+  - Plastic Saber | 3 | 6 - 13 | - | 3.3 | No | 240 | 84 | Sales Man
+  - Hammer | 4 | 8-18 | - | 2.4 | No | 480 | 168 | Sales Man
+  - Sickle | 3 | 10-17 | - | 2.1 | No | 500 | 175 | Sales Man
+  - Small Bow | 1 | 3-6 | - | 100 | Yes | 500 | 175 | Sales Man
+  - Bronze Dagger | 4 | 12-16 | - | 2 | No | 470 | 164 | Sales Man
+  - Armor Name Test | Level Test | Defense Test | Power Test | Range Test | Magic Test | Artillery Test | price/Buy Test | price/Sell Test | Shop Test
+  - Blue Beanie | 1 | 3 | 0 | 0 | 1 | 0 | 140 | 49 | Sales Man
+  - Red Beanie | 1 | 4 | 0 | 0 | 0 | 0 | 200 | 70 | Sales Man
+  - Red Shirt | 3 | 7 | 0 | 0 | 0 | 0 | 250 | 87 | Sales Man
+  - Brown Shoe | 1 | 2 | 1 | 0 | 0 | 0 | 110 | 38 | Sales Man
+  - Blue Jeans | 4 | 8 | 1 | 0 | 0 | 0 | 530 | 185 | Sales Man
+  - Green Pants | 1 | 5 | 0 | 0 | 0 | 0 | 200 | 70 | Sales Man
+  - Yellow Pants | 2 | 6 | 0 | 0 | 0 | 0 | 300 | 105 | Sales Man
+  - Paper Bag | 2 | 5 | 1 | 0 | 1 | 0 | 275 | 96 | Sales Man
+  - Clover Hat | 2 | 8 | 0 | 2 | 1 | 0 | 900 | 315 | Sales Man
+  - Half Coconut | 5 | 12 | 2 | 0 | 0 | 0 | 1,200 | 420 | Sales Man
+  - Half Ski Mask | 2 | 5 | 2 | 0 | 0 | 0 | 300 | 105 | Sales Man
+  - Full Ski Mask | 3 | 7 | 2 | 0 | 1 | 0 | 500 | 175 | Sales Man
+  - Archer Hat | 5 | 11 | 0 | 7 | 0 | 0 | 1,600 | 560 | Sales Man
+  - Food Name Test | Effect Test | price/Buy Test | price/Sell Test | Shop Test
+  - Apple | Heals 50 HP | $50 | $18 | Sales Man
+  - Banana | Heals 100 MP and 20 HP | $35 | $12 | Sales Man
+============================================================
+Sam Shoe
+Purpose: Sam Shoe is a vendor who operates a shop at the Tropical Beach. He sells footwear to players.
+Items / lists on page:
+  - Sam Shoe
+  - Sam Shoe
+  - Statistics
+  - Gender | Male
+  - Location | Tropical Beach ( #58 )
+  - Service | Shop
+  - Armor Name Test | Level Test | Defense Test | Power Test | Range Test | Magic Test | Artillery Test | price/Buy Test | price/Sell Test | Shop Test
+  - Blue Magic Shoe | 7 | 6 | 0 | 0 | 3 | 0 | 1,200 | 420 | Sam Shoe
+  - Cursed Shoe | 8 | 8 | 1 | 0 | 6 | 0 | 4,500 | 1,575 | Sam Shoe
+  - Elf Shoe | 5 | 6 | 0 | 4 | 1 | 0 | 800 | 280 | Sam Shoe
+  - Elf Bell Shoe | 8 | 7 | 0 | 5 | 1 | 0 | 1,300 | 454 | Sam Shoe
+  - Double Bell Shoe | 17 | 9 | 0 | 6 | 1 | 0 | 4,500 | 1,575 | Sam Shoe
+  - Steel Boot | 15 | 15 | 3 | 0 | 0 | 0 | 3,000 | 1,050 | Sam Shoe
+  - Magnesium Boot | 23 | 20 | 4 | 0 | 0 | 0 | 8,000 | 2,800 | Sam Shoe
+  - Zinc Boot | 27 | 22 | 5 | 0 | 0 | 0 | 14,000 | 4,900 | Sam Shoe
+  - Future Boot | 40 | 27 | 7 | 2 | 2 | 0 | 23,000 | 8,049 | Sam Shoe
+  - Spiked Dino Boot | 50 | 32 | 9 | 1 | 0 | 0 | 37,000 | 12,950 | Sam Shoe
+  - Blue Crystal Boot | 40 | 19 | 0 | 0 | 13 | 0 | 16,000 | 5,600 | Sam Shoe
+  - Pink Crystal Boot | 40 | 19 | 2 | 2 | 12 | 0 | 16,000 | 5,600 | Sam Shoe
+  - Assault Boot | 45 | 23 | 2 | 11 | 0 | 0 | 24,000 | 8,400 | Sam Shoe
+  - Imperial Boot | 65 | 35 | 10 | 0 | 0 | 0 | 65,000 | 22,750 | Sam Shoe
+  - Achilles Boot | 60 | 28 | 0 | 13 | 0 | 0 | 40,000 | 14,000 | Sam Shoe
+  - Relic Boot | 53 | 22 | 2 | 0 | 16 | 0 | 28,000 | 9,800 | Sam Shoe
+  - Beholder Boot | 74 | 38 | 13 | 0 | 0 | 0 | 90,000 | 31,499 | Sam Shoe
+  - Element Boot | 65 | 25 | 0 | 0 | 18 | 0 | 44,000 | 15,399 | Sam Shoe
+  - Archaic Boot | 72 | 31 | 5 | 14 | 0 | 0 | 60,000 | 21,000 | Sam Shoe
+  - Skull Crusher Boot | 85 | 42 | 15 | 0 | 0 | 0 | 150,000 | 52,500 | Sam Shoe
+  - Earth Boot | 101 | 34 | 0 | 16 | 0 | 0 | 95,000 | 33,250 | Sam Shoe
+  - Serpent Boot | 90 | 28 | 4 | 0 | 20 | 0 | 80,000 | 28,000 | Sam Shoe
+  - Acid Boot | 110 | 45 | 17 | 2 | 0 | 0 | 210,000 | 73,500 | Sam Shoe
+  - Bladed Boot | 160 | 55 | 21 | 0 | 0 | 0 | 400,000 | 140,000 | Sam Shoe
+============================================================
+Samuel
+Purpose: Samuel is a resident of Petropolis who gives the player information about Pet helmets and special stats.
+Items / lists on page:
+  - Samuel
+  - Samuel
+  - Statistics
+  - Gender | Male
+  - Location | (#48) Petropolis
+============================================================
+Scarlet
+Purpose: Scarlet is a resident of Fairyville who really wants to scare her friends and others, but she can't do it without a scary hockey mask.
+Items / lists on page:
+  - Scarlet
+  - Scarlet
+  - Statistics
+  - Gender | Female
+  - Location | (#22) Fairyville
+  - Mission | Get Scarlet a Hockey Mask
+============================================================
+Scott
+Purpose: Scott is an NPC located in Long Dunjoun server 4
+Items / lists on page:
+  - Enforcer Helmet
+  - Enforcer Helmet
+  - Crafting cost: 3,800,000
+  - Thorn Wood | Thorn Wood x3
+  - Pine Block | Pine Block x2
+  - Chestnut Wood | Chestnut Wood x1
+  - Willow Wood | Willow Wood x2
+  - Palm Tree Wood | Palm Tree Wood x4
+  - Mud Fish | Mud Fish x3
+  - Enforcer Armor
+  - Enforcer Armor
+  - Crafting cost: 4,055,000
+  - Thorn Wood | Thorn Wood x2
+  - Pine Block | Pine Block x5
+  - Chestnut Wood | Chestnut Wood x5
+  - Willow Wood | Willow Wood x1
+  - Palm Tree Wood | Palm Tree Wood x3
+  - Mud Fish | Mud Fish x1
+  - Enforcer Legs
+  - Enforcer Legs
+  - Crafting cost: 3,850,000
+  - Thorn Wood | Thorn Wood x1
+  - Pine Block | Pine Block x5
+  - Chestnut Wood | Chestnut Wood x2
+  - Willow Wood | Willow Wood x4
+  - Palm Tree Wood | Palm Tree Wood x2
+  - Mud Fish | Mud Fish x1
+  - Frozen Mithril Axe
+  - Frozen Mithril Axe
+  - Crafting cost: 6,400,000
+  - Snow Covered Wood | Snow Covered Wood x6
+  - Robot Bar | Robot Bar x2
+  - Snow Fish | Snow Fish x5
+  - Ice Fish | Ice Fish x2
+  - Shiny Ice Fish | Shiny Ice Fish x2
+  - God Dagger
+  - God Dagger
+  - Crafting cost: 3,100,000
+  - Shiny Sliver | Shiny Sliver x2
+  - Phantom Wand
+  - Phantom Wand
+  - Crafting cost: 2,600,000
+  - Puffer | Puffer x4
+  - Shiny Shroom Serpent | Shiny Shroom Serpent x1
+  - Stagnant Scum | Stagnant Scum x1
+  - Purple Sheet Wood | Purple Sheet Wood x5
+  - Phantom Staff
+  - Phantom Staff
+  - Crafting cost: 3,700,000
+  - Purple Sheet Wood | Purple Sheet Wood x5
+  - File:Hertle Violet.png | Hertle Violet x4
+  - Chestnut Wood | Chestnut Wood x1
+  - File:Shiny swerm.png | Shiny swerm x1
+  - Divine Bow
+  - Divine Bow
+  - Crafting cost: 35,500,000
+  - Shiny Flipper | Shiny Flipper x6
+  - File:Shiny Plant Fungos.png | Shiny Plant Fungos x3
+  - Mithril Shield
+  - Mithril Shield
+  - Crafting cost: 4,000,000,000
+  - File:Tree of Red.png | Tree of Red x1
+  - File:Tree of pink.png | Tree of pink x3
+  - File:Manggo tree.png | Manggo tree x4
+  - File:Magma coy.png | Magma coy x7
+============================================================
+Shane Shield
+Purpose: Shane Shield is a shield seller located at Shane Shield's House . Shane sells many different varieties of shields .
+Items / lists on page:
+  - Shane Shield
+  - Shane Shield
+  - Statistics
+  - Gender | Male
+  - Location | Shane Shield's House ( #121 )
+  - Service | Shop
+  - Shield Name Test | Level Test | Defense Test | price/Buy Test | price/Sell Test | Shop Test
+  - Wood Scrap Shield | 7 | 17 | 2,000 | 700 | Shane Shield
+  - Garbage Can Lid | 7 | 17 | 2,500 | 875 | Shane Shield
+  - Stop Sign | 9 | 22 | 2,900 | 1,014 | Shane Shield
+  - Smiley Tin Shield | 11 | 25 | 3,400 | 1,190 | Shane Shield
+  - Wood Metal Shield | 15 | 27 | 4,200 | 1,470 | Shane Shield
+  - Bronze Shield | 17 | 30 | 6,200 | 2,170 | Shane Shield
+  - Protector Shield | 24 | 45 | 10,000 | 3,500 | Shane Shield
+  - Stone Shield | 30 | 50 | 15,000 | 5,250 | Shane Shield
+  - Ancient Shield | 61 | 69 | 82,000 | 28,699 | Shane Shield
+  - Future Shield | 72 | 80 | 95,000 | 33,250 | Shane Shield
+  - Dino Shield | 83 | 91 | 155,500 | 54,425 | Shane Shield
+  - Robot Shield | 92 | 97 | 220,000 | 77,000 | Shane Shield
+  - Beholder Shield | 113 | 110 | 290,000 | 101,500 | Shane Shield
+  - Skull Crusher Shield | 124 | 117 | 370,000 | 129,499 | Shane Shield
+  - Acid Shield | 154 | 130 | 460,000 | 161,000 | Shane Shield
+  - Kreeton Shield | 189 | 141 | 551,000 | 192,850 | Shane Shield
+  - Bladed Shield | 248 | 159 | 1,005,000 | 351,750 | Shane Shield
+  - Cyro Shield | 440 | 240 | 12,110,000 | 4,238,500 | Shane Shield
+  - Ultra Shield | 545 | 270 | 22,000,000 | 7,699,999 | Shane Shield
+============================================================
+Sneed
+Purpose: Sneed is a vendor who operates a shop in  the Long Dungeon.
+Items / lists on page:
+  - Sneed
+  - Sneed
+  - Statistics
+  - Gender | Male
+  - Location | (#26) Long Dungeon
+  - Service | Shop
+  - Weapon Name Test | Level Test | 500 Test | Special Test | Reach Test | Two-Handed Test | price/Buy Test | price/Sell Test | Shop Test
+  - Spherical Staff | 44 | 48 - 73 | - | 4.8 | Yes | 57,000 | 19,950 | Sneed
+  - Frosters Bow | 58 | 128-125 | Ice Damage +9 | 100 | Yes | 116,000 | 40,600 | Sneed
+  - Light Sword | 75 | 101 - 117 | - | 4.3 | No | 110,000 | 38,500 | Sneed
+  - Single Hatred Blade | 83 | 96 - 128 | - | 3.9 | No | 143,000 | 50,050 | Sneed
+  - Blade of Hatred | 90 | 154 - 203 | - | 4.9 | Yes | 220,000 | 77,000 | Sneed
+  - Heated Staff | 50 | 55 - 80 | - | 5.1 | Yes | 75,000 | 26,250 | Sneed
+  - Dino Blade | 96 | 161 - 210 | - | 4.9 | Yes | 265,000 | 92,750 | Sneed
+  - Wand of Blessings | 46 | 34 - 51 | - | 3.9 | No | 54,000 | 18,900 | Sneed
+  - Fallen Queens Spectre | 58 | 66 - 91 | - | 5.6 | Yes | 98,000 | 34,300 | Sneed
+  - Cyborg Bow | 83 | 84 - 108 | - | 100 | Yes | 205,000 | 71,750 | Sneed
+  - Frosting Trident | 106 | 145 - 179 | - | 5.6 | Yes | 350,000 | 122,499 | Sneed
+  - Mummified Axe | 100 | 92 - 143 | - | 4 | No | 205,000 | 71,750 | Sneed
+  - Armor Name Test | Level Test | Defense Test | Power Test | Range Test | Magic Test | Artillery Test | price/Buy Test | price/Sell Test | Shop Test
+  - Royal Helmet | 69 | 34 | 0 | 1 | 31 | 0 | 112,000 | 39,200 | Sneed
+  - Protector Helmet | 46 | 54 | 1 | 13 | 1 | 0 | 80,000 | 28,000 | Sneed
+  - Dino Scale Helmet | 90 | 99 | 22 | 3 | 0 | 0 | 285,000 | 99,750 | Sneed
+  - Samurai Helmet | 57 | 56 | 7 | 14 | 0 | 0 | 100,000 | 35,000 | Sneed
+  - Helmet of Hatred | 84 | 94 | 19 | 0 | 0 | 0 | 235,000 | 82,250 | Sneed
+  - Imperial Helmet | 110 | 110 | 25 | 0 | 0 | 0 | 470,000 | 164,500 | Sneed
+  - Dino Scale Armor | 81 | 70 | 18 | 3 | 0 | 0 | 190,000 | 66,500 | Sneed
+  - Royal Armor | 48 | 30 | 0 | 0 | 24 | 0 | 52,000 | 18,200 | Sneed
+  - Protector Suit | 44 | 37 | 0 | 19 | 0 | 0 | 58,000 | 20,300 | Sneed
+  - Samurai Armor | 51 | 41 | 7 | 20 | 0 | 0 | 70,000 | 24,500 | Sneed
+  - Armor of Hatred | 74 | 65 | 65 | 0 | 0 | 0 | 147,000 | 51,450 | Sneed
+  - Imperial Armor | 101 | 79 | 21 | 0 | 0 | 0 | 345,000 | 120,749 | Sneed
+  - Royal Legs | 43 | 50 | 0 | 0 | 19 | 0 | 41,000 | 14,349 | Sneed
+  - Protector Legs | 40 | 31 | 0 | 16 | 0 | 0 | 47,000 | 16,450 | Sneed
+  - Dino Scale Legs | 77 | 61 | 15 | 2 | 0 | 0 | 159,000 | 55,650 | Sneed
+  - Samurai Legs | 50 | 35 | 6 | 17 | 0 | 0 | 60,000 | 21,000 | Sneed
+  - Legs of Hatred | 70 | 57 | 13 | 0 | 0 | 0 | 128,000 | 44,800 | Sneed
+  - Imperial Legs | 98 | 71 | 17 | 0 | 0 | 0 | 285,000 | 99,750 | Sneed
+============================================================
+Snoop
+Purpose: Snoop is a vendor who operates a shop in Snoop's Shop, located in Fairyville. Snoop is an older man who lives in his Fairyville home (named after himself) with Susan, a healer. Given Snoop's inclination to keep his "Store" sign inside his house instead of outside, the implication is that he isn't a very bright character.
+Items / lists on page:
+  - Snoop
+  - Snoop
+  - Statistics
+  - Gender | Male
+  - Location | (#24) Snoop's Shop
+  - Service | Shop
+  - Weapon Name Test | Level Test | Damage Test | Special Test | Reach Test | Two-Handed Test | price/Buy Test | price/Sell Test | Shop Test
+  - Meat Cleaver | 5 | 15 - 22 | - | 2.3 | No | 810 | 283 | Snoop
+  - Natures Staff | 17 | 27 - 49 | - | 4.4 | Yes | 8,400 | 2,940 | Snoop
+  - Nightingale Wand | 21 | 16 - 30 | - | 3 | No | 5,800 | 2,029 | Snoop
+  - Nightingale Staff | 22 | 33 - 53 | - | 4.4 | Yes | 13,000 | 4,550 | Snoop
+  - Chunk Mace | 19 | 22 - 44 | - | 3 | No | 5,500 | 1,924 | Snoop
+  - Two Handed Mace | 23 | 44 - 85 | - | 4.4 | Yes | 12,000 | 4,200 | Snoop
+  - Mega Sword | 40 | 87 - 130 | - | 5.5 | Yes | 48,000 | 16,800 | Snoop
+  - Rich Mans Bow | 19 | 34 - 48 | - | 100 | Yes | 11,500 | 4,024 | Snoop
+  - Angel Wings Bow | 25 | 39 - 55 | - | 100 | Yes | 16,000 | 5,600 | Snoop
+  - Mechanic Wing Bow | 30 | 45 - 64 | - | 100 | Yes | 23,500 | 8,225 | Snoop
+  - Armor Name Test | Level Test | Defense Test | Power Test | Range Test | Magic Test | Artillery Test | price/Buy Test | price/Sell Test | Shop Test
+  - Archer Patches Hat | 15 | 17 | 1 | 9 | 1 | 0 | 3,500 | 1,225 | Snoop
+  - Spartan Helmet | 32 | 53 | 6 | 1 | 1 | 0 | 15,000 | 5,250 | Snoop
+  - Knight Helmet | 35 | 56 | 7 | 0 | 0 | 0 | 18,000 | 6,300 | Snoop
+  - Magician Armor | 33 | 22 | 1 | 2 | 15 | 0 | 12,000 | 4,200 | Snoop
+  - Magician Armor Legs | 28 | 17 | 0 | 1 | 10 | 0 | 7,000 | 2,450 | Snoop
+  - Bronze Plate Armor | 23 | 28 | 4 | 1 | 0 | 0 | 8,000 | 2,800 | Snoop
+  - Bronze Plate Legs | 22 | 24 | 4 | 0 | 0 | 0 | 6,800 | 2,380 | Snoop
+  - Knight Armor | 29 | 34 | 6 | 0 | 0 | 0 | 12,000 | 4,200 | Snoop
+  - Knight Armor Legs | 27 | 28 | 5 | 0 | 0 | 0 | 10,000 | 3,500 | Snoop
+  - Strong Basket Helmet | 37 | 49 | 11 | 11 | 0 | 0 | 40,000 | 14,000 | Snoop
+============================================================
+Susan
+Purpose: Susan is the nurse stationed at Fairyville inside Snoop's House. She will fully restore the player's HP and MP.
+Items / lists on page:
+  - Susan
+  - Susan
+  - Statistics
+  - Gender | Female
+  - Location | (#24) Snoop's Shop
+  - Service | Healing
+============================================================
+Tanner
+Purpose: Tanner is the vendor on the first floor of the Pet Building in Petropolis. He sells 6 Stage 1 pets for players to purchase.
+Items / lists on page:
+  - Tanner
+  - Tanner
+  - Statistics
+  - Gender | Male
+  - Location | (#53) Pet Building Level 1
+  - Service | Shop
+  - Pet Name Test | Health Test | Power Test | Dexterity Test | Defense Test | Price Test | Modes Test
+  - Tebra | 16 | 4 | 4 | 2 | $200000 | Full Attack mode Full power attack mode Half loot half attack
+  - Marshy | 23 | 6 | 1 | 3 | $275000 | Full power attack mode Full attack mode Full on defensive mode
+  - Baby Bounce | 10 | 2 | 2 | 1 | $150000 | Full loot mode Half loot half attack 25% pick up 75% attack
+  - Petri | 14 | 2 | 4 | 1 | $170000 | Full loot mode Half loot half attack 25% pick up 75% attack
+  - Gibler | 26 | 6 | 2 | 3 | $290000 | Full on defensive mode Full attack mode Half coin pickup and 75% attack mode
+  - Fisky | 17 | 4 | 7 | 2 | $310000 | Quick attack mode Full loot mode Increase luck mode
+============================================================
+Tanya
+Purpose: Tanya is the nurse stationed at Pablo's House. She will fully restore the player's HP and MP.
+Items / lists on page:
+  - Tanya
+  - Tanya
+  - Statistics
+  - Gender | Female
+  - Location | (#31) Pablo's House
+  - Service | Healing
+============================================================
+Ted
+Purpose: Ted is a vendor who operates a shop on the 3rd floor of the Pet Building in Petropolis. He sells 3 Stage 1 pets for the player to purchase.
+Items / lists on page:
+  - Ted
+  - Ted
+  - Statistics
+  - Gender | Male
+  - Location | (#55) Pet Building Level 3
+  - Service | Shop
+  - Pet Name Test | Health Test | Power Test | Dexterity Test | Defense Test | Price Test | Modes Test
+  - Dwimplepike | 15 | 7 | 2 | 4 | $235000 | Full attack mode Full power attack mode Half loot half attack
+  - Squatch | 20 | 7 | 4 | 3 | $327500 | Full extreme power attack mode Full attack mode Half loot half extreme attack mode
+  - Stalkling | 24 | 9 | 3 | 3 | $350000 | Full extreme power attack mode Full power attack mode Half loot half extreme attack mode
+============================================================
+Thomas
+Purpose: Thomas is an older man who hangs around Mushroom Alley.
+Items / lists on page:
+  - Thomas
+  - Thomas
+  - Statistics
+  - Gender | Male
+  - Location | (#5) Mushroom Alley
+============================================================
+Tiberius
+Purpose: Tiberius is a vendor who operates a shop at the Arena Entrace.
+Items / lists on page:
+  - Tiberius
+  - Tiberius
+  - Statistics
+  - Gender | Male
+  - Location | Arena Entrace  (#11 )
+  - Service | Shop
+  - Weapon Name Test | Level Test | Damage Test | Special Test | Reach Test | Two-Handed Test | price/Buy Test | price/Sell Test | Shop Test
+  - Wooden Spear | 14 | 36 - 49 | - | 4.3 | Yes | 4,900 | 1,715 | Tiberius
+  - Skull Spear | 24 | 54 - 77 | - | 4.9 | Yes | 12,500 | 4,375 | Tiberius
+  - Eagle Staff | 27 | 37 - 58 | - | 4.7 | Yes | 17,000 | 5,950 | Tiberius
+  - Reptile Wand | 28 | 20 - 34 | - | 3.3 | No | 9,000 | 3,150 | Tiberius
+  - Single Godly Blade | 109 | 96 - 130 | +18 Ice Damage | 4.0 | No | 255,000 | 89,250 | Tiberius
+  - Armor Name Test | Level Test | Defense Test | Power Test | Range Test | Magic Test | Artillery Test | price/Buy Test | price/Sell Test | Shop Test
+  - Apollos Helmet | 24 | 39 | 2 | 0 | 8 | 0 | 15,000 | 5,250 | Tiberius
+  - Apollos Armor | 19 | 23 | 6 | 9 | 1 | 0 | 9,000 | 3,150 | Tiberius
+  - Apollos Armor Legs | 18 | 17 | 1 | 8 | 1 | 0 | 6,000 | 2,100 | Tiberius
+  - Stone Helmet | 37 | 58 | 8 | 0 | 0 | 0 | 22,000 | 7,699 | Tiberius
+  - Stone Armor | 34 | 37 | 7 | 0 | 0 | 0 | 15,000 | 5,250 | Tiberius
+  - Stone Armor Legs | 31 | 30 | 6 | 0 | 0 | 0 | 13,500 | 4,725 | Tiberius
+  - Gold Helmet | 43 | 61 | 7 | 2 | 2 | 0 | 26,000 | 9,100 | Tiberius
+  - Gold Plate Armor | 41 | 41 | 6 | 2 | 1 | 0 | 22,000 | 7,699 | Tiberius
+  - Gold Plate Legs | 38 | 34 | 5 | 1 | 2 | 0 | 17,000 | 5,950 | Tiberius
+  - Witch Hat | 36 | 15 | 1 | 1 | 19 | 0 | 13,000 | 4,550 | Tiberius
+  - Blue Wizard Robe | 16 | 14 | 0 | 0 | 10 | 0 | 6,000 | 2,100 | Tiberius
+  - Blue Wizard Pants | 13 | 13 | 0 | 0 | 7 | 0 | 4,000 | 1,400 | Tiberius
+  - Fish Scale Armor | 25 | 25 | 2 | 13 | 2 | 0 | 17,000 | 5,950 | Tiberius
+  - Fish Scale Legs | 24 | 19 | 1 | 10 | 1 | 0 | 13,000 | 4,550 | Tiberius
+  - Super Hero Shirt | 32 | 11 | 10 | 5 | 5 | 0 | 16,000 | 5,600 | Tiberius
+  - Shades | 3 | 1 | 1 | 2 | 1 | 0 | 350 | 122 | Tiberius
+  - Alloy Wolf Helmet | 93 | 78 | 0 | 20 | 1 | 0 | 320,000 | 112,000 | Tiberius
+  - Food Name Test | Effect Test | price/Buy Test | price/Sell Test | Shop Test
+  - Banana | Heals 100 MP and 20 HP | $0 | $0 | Tiberius
+  - Apple | Heals 50 HP | $0 | $0 | Tiberius
+  - Watermelon | Heals 200 HP and 50 MP | $0 | $0 | Tiberius
+============================================================
+Toddwell
+Purpose: Helmets Template:CraftingReci Armors Leggings
+Items / lists on page:
+  - Toddwell
+  - Toddwell
+  - Statistics
+  - Gender | Male
+  - Location | (#145) Cloud Fort
+  - Service | Shop
+  - Neoplasti Armor
+  - Neoplasti Armor
+  - Crafting cost: 60,500,000
+  - Lava Reef Fish | Lava Reef Fish x3
+  - Palm Tree Wood | Palm Tree Wood x2
+  - Neoplasti Legs
+  - Neoplasti Legs
+  - Crafting cost: 60,000,000
+  - Shiny Lava Reef Fish | Shiny Lava Reef Fish x1
+  - Palm Tree Wood | Palm Tree Wood x4
+  - God Blade
+  - God Blade
+  - Crafting cost: 85,000,000
+  - Shiny Hairloom | Shiny Hairloom x1
+  - Palm Tree Wood | Palm Tree Wood x4
+  - Cloud Tree Wood | Cloud Tree Wood x2
+  - God Scimitar
+  - God Scimitar
+  - Crafting cost: 55,000,000
+  - Pootnick | Pootnick x3
+  - Red Mushroom Cube | Red Mushroom Cube x1
+  - Hertle | Hertle x2
+  - Angelic Bow
+  - Angelic Bow
+  - Crafting cost: 76,000,000
+  - Snow Fish | Snow Fish x4
+  - Pine Block | Pine Block x2
+  - Cloud Tree Wood | Cloud Tree Wood x2
+  - Gemstone Wand
+  - Gemstone Wand
+  - Crafting cost: 62,000,000
+  - Mushroom Coy | Mushroom Coy x2
+  - Subordinate | Subordinate x2
+  - Snow Covered Wood | Snow Covered Wood x2
+  - Gemstone Staff
+  - Gemstone Staff
+  - Crafting cost: 76,000,000
+  - Chestnut Wood | Chestnut Wood x3
+  - Glopper | Glopper x5
+  - Neoplasti Blaster
+  - Neoplasti Blaster
+  - Crafting cost: 77,000,000
+  - Dark Reaper | Dark Reaper x5
+  - Maple Wood | Maple Wood x5
+============================================================
+Train Shack Man
+Purpose: Note: After the train system was removed the Train Shack Man's dialogue had been changed Note: There are two Train Shack Men with different speech Train Shack Man is a man who handles the train operations to and from Aqualantis. He stands at both Mushroom Train Station and Aqualantis. You can buy a one-way train boarding pass from him for $1,000.
+Items / lists on page:
+  - Train Shack Man
+  - Train Shack Man
+  - Statistics
+  - Gender | Male
+  - Location | (#61) Mushroom Train Station & (#64) Aqualantis
+  - Service | Train Ticketmaster
+============================================================
+Travis
+Purpose: Travis is a vendor who operates a shop at Snowy Flats .
+Items / lists on page:
+  - Travis
+  - Travis
+  - Statistics
+  - Gender | Male
+  - Location | Snowy Flats ( #83 )
+  - Service | Shop
+  - Weapon Name Test | Level Test | Damage Test | Special Test | Reach Test | Two-Handed Test | price/Buy Test | price/Sell Test | Shop Test
+  - Ocean Staff | 34 | 40 - 63 | - | 4.3 | Yes | 28,000 | 9,800 | Travis
+  - Night Glow Wand | 34 | 23 - 37 | - | 3.1 | No | 16,000 | 5,600 | Travis
+  - Tropical Staff | 37 | 43 - 66 | - | 4.7 | Yes | 34,000 | 11,900 | Travis
+  - Diamond Studded Bow | 51 | 62 - 84 | - | 100 | Yes | 67,000 | 23,450 | Travis
+  - Armor Name Test | Level Test | Defense Test | Power Test | Range Test | Magic Test | Artillery Test | price/Buy Test | price/Sell Test | Shop Test
+  - Reinforced Bush Armor | 32 | 30 | 2 | 15 | 2 | 0 | 26,000 | 9,100 | Travis
+  - Reinforced Bush Legs | 31 | 24 | 1 | 12 | 1 | 0 | 21,100 | 7,384 | Travis
+  - Flak Jacket | 35 | 32 | 3 | 16 | 3 | 0 | 36,000 | 12,600 | Travis
+  - Sorcerer Robe | 38 | 23 | 0 | 0 | 19 | 0 | 20,000 | 7,000 | Travis
+  - Jester Shirt | 40 | 24 | 0 | 2 | 19 | 0 | 25,000 | 8,750 | Travis
+  - Sorcerer Pants | 34 | 18 | 0 | 0 | 14 | 0 | 16,000 | 5,600 | Travis
+  - Jester Pants | 36 | 19 | 0 | 2 | 15 | 0 | 19,000 | 6,650 | Travis
+  - Sorcerer Hat and Glasses | 40 | 16 | 0 | 0 | 22 | 0 | 19,000 | 6,650 | Travis
+  - Sorcerer Copter Hat | 45 | 18 | 0 | 1 | 23 | 0 | 26,000 | 9,100 | Travis
+  - Jester Hat | 50 | 19 | 0 | 3 | 25 | 0 | 35,000 | 12,250 | Travis
+  - Horned Helmet | 45 | 62 | 12 | 2 | 0 | 0 | 30,000 | 10,500 | Travis
+  - Green Face Helmet | 30 | 45 | 2 | 9 | 0 | 0 | 22,000 | 7,699 | Travis
+  - Steel Helmet Hat | 33 | 47 | 1 | 10 | 1 | 0 | 29,000 | 10,150 | Travis
+  - Cone Helmet | 54 | 67 | 13 | 2 | 2 | 0 | 50,000 | 17,500 | Travis
+  - Ghost Mask | 55 | 21 | 7 | 0 | 27 | 0 | 51,000 | 17,850 | Travis
+  - Cursed Robe | 40 | 25 | 1 | 0 | 21 | 0 | 31,000 | 10,850 | Travis
+  - Cursed Pants | 37 | 20 | 1 | 0 | 16 | 0 | 25,000 | 8,750 | Travis
+  - Spiked Shell Helmet | 41 | 52 | 15 | 12 | 1 | 0 | 65,000 | 22,750 | Travis
+  - Achilles Armor | 105 | 65 | 0 | 34 | 0 | 0 | 318,000 | 111,300 | Travis
+  - Achilles Legs | 100 | 60 | 0 | 28 | 0 | 0 | 290,000 | 101,500 | Travis
+  - Achilles Helmet | 104 | 82 | 0 | 30 | 0 | 0 | 345,000 | 120,749 | Travis
+  - Relic Armor | 100 | 49 | 4 | 0 | 38 | 0 | 239,000 | 83,650 | Travis
+  - Relic Legs | 94 | 45 | 3 | 0 | 34 | 0 | 213,000 | 74,550 | Travis
+  - Relic Helmet | 110 | 65 | 4 | 0 | 39 | 0 | 380,000 | 133,000 | Travis
+  - Food Name Test | Effect Test | price/Buy Test | price/Sell Test | Shop Test
+  - Banana | Heals 100 MP and 20 HP | $35 | $12 | Travis
+  - Apple | Heals 50 HP | $50 | $18 | Travis
+============================================================
+Tristan
+Purpose: Tristan is an NPC who stands just outside Petropolis. He provides some useful information for players looking to buy their first pet, and players who already own pets.
+Items / lists on page:
+  - Tristan
+  - Tristan
+  - Statistics
+  - Gender | Male
+  - Location | (#48) Petropolis
+============================================================
+Val
+Purpose: Val is the vendor who operates the Pet Helmet Shop in Petropolis. He sells all different types of Pet Helmets, some with special abilities, such as Luck and Healing.
+Items / lists on page:
+  - Val
+  - Val
+  - Statistics
+  - Gender | Male
+  - Location | (#51) Pet Helmet Shop
+  - Service | Shop
+  - Item Name Test | Level Test | Defense Test | Heal Test | Luck Test | Speed Test | price/Buy Test | price/Sell Test | Shop Test
+  - Pet Striped Beanie | 1 | 3 | 0 | 0 | 0 | 200 | 70 | Val
+  - Pet Bowtie | 1 | 1 | 0 | 0 | 0 | 90 | 31 | Val
+  - Pet Melon Helmet | 4 | 11 | 0 | 0 | 0 | 1,150 | 402 | Val
+  - Pet Archer Hat | 4 | 10 | 0 | 2 | 0 | 1,900 | 665 | Val
+  - Pet Oriental Hat | 5 | 12 | 0 | 0 | 0 | 1,500 | 525 | Val
+  - Pet Crumby Hat | 6 | 8 | 2 | 0 | 0 | 1,300 | 454 | Val
+  - Pet Cowboy Hat | 18 | 12 | 0 | 0 | 0.11 | 8,000 | 2,800 | Val
+  - Pet Army Helmet | 16 | 30 | 0 | 0 | 0 | 5,500 | 1,924 | Val
+  - Pet Apollo Helmet | 23 | 35 | 0 | 3 | 0 | 13,000 | 4,550 | Val
+  - Pet Wizard Hat | 24 | 11 | 6 | 0 | 0 | 2,300 | 805 | Val
+  - Pet Spartan Helmet | 27 | 44 | 0 | 0 | 0 | 12,000 | 4,200 | Val
+  - Pet Witch Hat | 33 | 15 | 10 | 0 | 0 | 12,500 | 4,375 | Val
+  - Pet Stone Helmet | 33 | 48 | 0 | 0 | 0 | 19,000 | 6,650 | Val
+  - Pet Strong Helmet | 35 | 44 | 0 | 4 | 0 | 35,000 | 12,250 | Val
+  - Pet Pirate Hat | 38 | 19 | 0 | 0 | 0.21 | 25,000 | 8,750 | Val
+  - Pet Horned Helmet | 40 | 52 | 0 | 0 | 0 | 30,000 | 10,500 | Val
+  - Pet Protector Helmet | 43 | 49 | 0 | 5 | 0 | 70,000 | 24,500 | Val
+  - Pet Adamantium Helmet | 45 | 56 | 0 | 0 | 0 | 38,000 | 13,300 | Val
+  - Pet Jester Hat | 48 | 19 | 15 | 2 | 0 | 33,000 | 11,550 | Val
+  - Pet Cone Helmet | 51 | 62 | 0 | 0 | 0 | 46,000 | 16,099 | Val
+  - Pet Samurai Helmet | 56 | 54 | 0 | 5 | 0 | 98,000 | 34,300 | Val
+  - Pet Cyborg Helmet | 76 | 67 | 0 | 6 | 0 | 180,000 | 62,999 | Val
+  - Pet Dino Scale Helmet | 87 | 95 | 0 | 0 | 0 | 275,000 | 96,250 | Val
+  - Pet Element Helmet | 117 | 64 | 20 | 0 | 0 | 385,000 | 134,750 | Val
+  - Pet Beholder Helmet | 121 | 110 | 0 | 0 | 0 | 510,000 | 178,500 | Val
+  - Pet Valor Helmet | 125 | 75 | 0 | 0 | 0.35 | 500,000 | 175,000 | Val
+  - Pet Earth Helmet | 131 | 87 | 0 | 7 | 0 | 465,000 | 162,750 | Val
+  - Pet Serpent Helmet | 181 | 74 | 21 | 0 | 0 | 660,000 | 230,999 | Val
+  - Pet Acid Helmet | 182 | 135 | 0 | 0 | 0 | 950,000 | 332,500 | Val
+  - Pet Pirate Helmet | 200 | 94 | 0 | 0 | 0.42 | 800,000 | 280,000 | Val
+============================================================
+Vince
+Purpose: Vince is a resident of Petropolis who offers the player some information about Pet Spirit Orbs.
+Items / lists on page:
+  - Vince
+  - Vince
+  - Statistics
+  - Gender | Male
+  - Location | (#48) Petropolis
+============================================================
+Viper
+Purpose: Viper is the new shopkeeper/vendor in Robo City. He sells high level items.
+Items / lists on page:
+  - Viper
+  - Viper
+  - Statistics
+  - Gender | Male
+  - Location | Viper's Shop ( #117 )
+  - Service | Shop
+  - Item Name Test | Level Test | Damage Test | Special Test | Reach Test | Two-Handed Test | price/Buy Test | price/Sell Test | Shop Test
+  - Eagle Slingshot | 29 | 45-57 | - | 100 | Yes | 22,000 | 7,699 | Viper
+  - Flaming Needle Bow | 69 | 73-90 | Fire Damage +10 | 100 | Yes | 148,000 | 51,800 | Viper
+  - Indian Wand | 40 | 30-46 | - | 3.5 | No | 36,000 | 12,600 | Viper
+  - Item Name Test | Level Test | Defense Test | Power Test | Range Test | Magic Test | Artillery Test | price/Buy Test | price/Sell Test | Shop Test
+  - Blue Crystal Helmet | 77 | 45 | 0 | 0 | 32 | 0 | 161,000 | 56,350 | Viper
+  - Future Helmet | 78 | 90 | 17 | 3 | 3 | 0 | 195,000 | 68,250 | Viper
+  - Lazer Shades | 13 | 12 | 0 | 14 | 0 | 0 | 3,100 | 1,085 | Viper
+  - Assault Helmet | 74 | 71 | 6 | 19 | 0 | 0 | 173,000 | 60,549 | Viper
+  - Robot Helmet | 98 | 106 | 21 | 0 | 2 | 0 | 365,000 | 127,749 | Viper
+  - Cyborg Helmet | 81 | 75 | 3 | 21 | 1 | 0 | 210,000 | 73,500 | Viper
+  - Neon Magic Helmet | 90 | 52 | 3 | 0 | 37 | 0 | 225,000 | 78,750 | Viper
+  - Astro Helmet | 96 | 60 | 0 | 2 | 35 | 0 | 290,000 | 101,500 | Viper
+  - Industrial Helmet | 90 | 76 | 5 | 25 | 0 | 0 | 275,000 | 96,250 | Viper
+  - Mocap Suit | 28 | 18 | 0 | 0 | 12 | 0 | 8,500 | 2,975 | Viper
+  - Blue Crystal Armor | 63 | 36 | 0 | 0 | 28 | 0 | 78,000 | 27,300 | Viper
+  - Future Armor | 69 | 61 | 14 | 3 | 2 | 0 | 120,000 | 42,000 | Viper
+  - Assault Armor | 68 | 55 | 3 | 23 | 0 | 0 | 125,000 | 43,750 | Viper
+  - Robot Armor | 90 | 76 | 17 | 0 | 1 | 0 | 250,000 | 87,500 | Viper
+  - Neon Magic Suit | 76 | 36 | 0 | 0 | 36 | 0 | 120,000 | 42,000 | Viper
+  - Cyborg Armor | 77 | 57 | 2 | 25 | 3 | 0 | 170,000 | 59,499 | Viper
+  - Astro Suit | 84 | 44 | 0 | 2 | 34 | 0 | 170,000 | 59,499 | Viper
+  - Industrial Armor | 88 | 58 | 3 | 29 | 0 | 0 | 240,000 | 84,000 | Viper
+  - Future Legs | 65 | 53 | 11 | 2 | 2 | 0 | 95,000 | 33,250 | Viper
+  - Blue Crystal Legs | 59 | 36 | 0 | 0 | 26 | 0 | 72,300 | 25,305 | Viper
+  - Mocap Pants | 26 | 16 | 0 | 0 | 8 | 0 | 5,100 | 1,785 | Viper
+  - Assault Legs | 67 | 51 | 3 | 20 | 0 | 0 | 111,000 | 38,850 | Viper
+  - Robot Legs | 86 | 67 | 14 | 0 | 1 | 0 | 210,000 | 73,500 | Viper
+  - Cyborg Legs | 75 | 54 | 2 | 22 | 2 | 0 | 152,000 | 53,200 | Viper
+  - Neon Magic Legs | 65 | 35 | 0 | 1 | 32 | 0 | 110,000 | 38,500 | Viper
+  - Astro Legs | 78 | 41 | 0 | 2 | 31 | 0 | 160,000 | 56,000 | Viper
+  - Industrial Legs | 84 | 55 | 5 | 25 | 0 | 0 | 230,000 | 80,500 | Viper
+============================================================
+Vlad Shoe
+Purpose: Not stated on wiki
+Items / lists on page:
+  - Vlad Shoe
+  - File:Vlad Shoe.png
+  - Statistics
+  - Gender | Male
+  - Location | Tropical Beach
+============================================================
+Wallace
+Purpose: Wallace is a vendor who operates a shop in Pablo's House . He is one of the two shopkeepers in Pablo's Home (along with Chance ), and among the four people living in the home together.
+Items / lists on page:
+  - Wallace
+  - Wallace
+  - Statistics
+  - Gender | Male
+  - Location | Pablo's House ( #79 )
+  - Service | Shop
+  - Weapon Name Test | Level Test | Damage Test | Special Test | Reach Test | Two-Handed Test | price/Buy Test | price/Sell Test | Shop Test
+  - Demons Fury | 52 | 47 - 81 | Fire Damage +11 | 4.4 | No | 40,000 | 14,000 | Wallace
+  - Ice Hammer | 55 | 45 - 88 | Ice Damage +13 | 3.6 | No | 48,000 | 16,800 | Wallace
+  - Ancient Battle Axe | 59 | 61 - 101 | - | 3.8 | No | 55,000 | 19,250 | Wallace
+  - Captains Rapier | 58 | 85 - 97 | - | 4.7 | No | 63,000 | 22,050 | Wallace
+  - Electric Infuriator | 70 | 80 - 100 | Shock Damage +15 | 4 | No | 90,000 | 31,499 | Wallace
+  - Axe of Minions | 68 | 110 - 162 | - | 4.6 | Yes | 82,000 | 28,699 | Wallace
+  - Electric Katana | 62 | 93 - 140 | Shock Damage +20 | 7.1 | Yes | 86,000 | 30,099 | Wallace
+  - Ice Blade of Gods | 77 | 113 - 155 | Ice Damage +27 | 5.5 | Yes | 125,000 | 43,750 | Wallace
+  - Barbarian Axe of Fire | 85 | 110 - 165 | Fire Damage +30 | 5.2 | Yes | 161,000 | 56,350 | Wallace
+  - Reapers Scythe | 86 | 150 - 198 | Fire Damage +30 | 4.8 | Yes | 186,000 | 65,099 | Wallace
+  - Crypt Bow of Fire | 43 | 49 - 70 | - | 100 | Yes | 45,000 | 15,749 | Wallace
+  - Beholder Wand | 84 | 52 - 85 | - | 4 | No | 175,000 | 61,249 | Wallace
+  - Beholder Staff | 89 | 90 - 118 | - | 5.7 | Yes | 210,000 | 73,500 | Wallace
+  - Beholder Bow | 101 | 92 - 121 | - | 100 | Yes | 280,000 | 98,000 | Wallace
+  - Beholder Sword | 125 | 107 - 152 | - | 3.9 | No | 270,000 | 94,500 | Wallace
+  - Beholder Axe | 126 | 159 - 232 | - | 4.6 | Yes | 450,000 | 157,500 | Wallace
+  - Small Skull Crusher | 134 | 116 - 154 | - | 4.3 | No | 350,000 | 122,499 | Wallace
+  - Skull Crusher | 140 | 179 - 243 | - | 5.5 | Yes | 576,000 | 201,600 | Wallace
+  - Armor Name Test | Level Test | Defense Test | Power Test | Range Test | Magic Test | Artillery Test | price/Buy Test | price/Sell Test | Shop Test
+  - Snout Zinc Helmet | 62 | 74 | 15 | 0 | 2 | 0 | 80,000 | 28,000 | Wallace
+  - Zinc Armor | 55 | 50 | 10 | 0 | 2 | 0 | 51,000 | 17,850 | Wallace
+  - Zinc Legs | 52 | 43 | 8 | 0 | 2 | 0 | 46,000 | 16,099 | Wallace
+  - Adamantium Helmet | 50 | 65 | 13 | 1 | 1 | 0 | 45,000 | 15,749 | Wallace
+  - Magnesium Helmet | 60 | 72 | 14 | 0 | 1 | 0 | 65,000 | 22,750 | Wallace
+  - Adamantium Armor | 47 | 45 | 8 | 1 | 1 | 0 | 30,000 | 10,500 | Wallace
+  - Adamantium Legs | 43 | 38 | 1 | 1 | 1 | 0 | 24,000 | 8,400 | Wallace
+  - Magnesium Armor | 52 | 48 | 9 | 0 | 1 | 0 | 38,000 | 13,300 | Wallace
+  - Magnesium Legs | 50 | 41 | 7 | 0 | 1 | 0 | 30,000 | 10,500 | Wallace
+============================================================
+Walter
+Purpose: Walter is a resident of Petropolis who offers the player some useful tips about pet love and how to manage it.
+Items / lists on page:
+  - Walter
+  - Walter
+  - Statistics
+  - Gender | Male
+  - Location | (#48) Petropolis
+============================================================
+Wayne
+Purpose: Wayne is a resident of Fairyville who is fed up with the stereotypes that many people have associated with people living in Fairyville.
+Items / lists on page:
+  - Wayne
+  - Wayne
+  - Statistics
+  - Gender | Male
+  - Location | (#25) Wayne's Home
+============================================================
+William
+Purpose: William is an older man in Wooden Plains, and is the first character in the game to speak to the player. It is assumed that he is friends with Ronald and the player. Despite having the first words in the opening cutscene, once the player begins the actual game, William's body is left on the ground, and he is unable to speak to the character ever again. He is the only NPC in the game who is unable to speak to the character during gameplay. William is also notable for mentioning that Mad Ricky and his Green Bouncers were coming back to Wooden Village to chop down the forest again, since this is only one of two references to Mad Ricky being present in the game (the other references is by Mystic at the Black Hooded Woods, who says that if the player is looking for him, he isn't there at the moment).
+Items / lists on page:
+  - William
+  - William
+  - Statistics
+  - Gender | Male
+  - Location | (#1) Wooden Plains
+============================================================
+Wilson
+Purpose: Wilson stands in Elandra Flatts. He issues the player a challenge to have at least 4 pets in their party at once.
+Items / lists on page:
+  - Wilson
+  - Wilson
+  - Statistics
+  - Gender | Male
+  - Location | (#49) Elandra Flatts
+  - Mission | Collect 4 Pets
+============================================================
+Wood Man Steve
+Purpose: Wood Man Steve is an NPC who can be found in Frog Country . . He will refine the player's raw logs into refined logs .
+Items / lists on page:
+  - Wood Man Steve
+  - Wood Man Steve
+  - Statistics
+  - Gender | Male
+  - Location | (#77) Frog Country
+  - Service | Shop
+  - Robot Bar
+  - Robot Bar
+  - Crafting cost: 7,000
+  - Robot Tree Log | Robot Tree Log x10
+  - Jungle Wood
+  - Jungle Wood
+  - Crafting cost: 6,200
+  - Jungle Tree Log | Jungle Tree Log x10
+  - Stacked Wood
+  - Stacked Wood
+  - Crafting cost: 5,500
+  - Tropical Tree Log | Tropical Tree Log x10
+  - Thorn Wood
+  - Thorn Wood
+  - Crafting cost: 7,100
+  - Thorn Tree Log | Thorn Tree Log x10
+  - Snow Covered Wood
+  - Snow Covered Wood
+  - Crafting cost: 6,300
+  - Snowy Tree Log | Snowy Tree Log x10
+  - Enforcer Gun
+  - Enforcer Gun
+  - Crafting cost: 5,050,000
+  - Glopper | Glopper x9
+============================================================
+Wood Man Tim
+Purpose: Wood Man Tim is an NPC who will refine raw logs into wood that can be used for crafting. He has a brother, Wood Man Steve located in Deep Forest . In order to create refined logs you will need money and 10 logs of the specified kind.
+Items / lists on page:
+  - Wood Man Tim
+  - Wood Man Tim
+  - Statistics
+  - Gender | Male
+  - Location | (#54) Pablo's House
+  - Service | Shop
+  - Palm Tree Wood
+  - Palm Tree Wood
+  - Crafting cost: 5,000
+  - Palm Tree Log | Palm Tree Log x10
+  - Blue Mushroom Cube
+  - Blue Mushroom Cube
+  - Crafting cost: 4,400
+  - Blue Mushroom Log | Blue Mushroom Log x10
+  - Red Mushroom Cube
+  - Red Mushroom Cube
+  - Crafting cost: 4,400
+  - Red Mushroom Log | Red Mushroom Log x10
+  - Purple Sheet Wood
+  - Purple Sheet Wood
+  - Crafting cost: 5,400
+  - Purple Tree Log | Purple Tree Log x10
+  - Willow Wood
+  - Willow Wood
+  - Crafting cost: 5,800
+  - Weeping Willow Log | Weeping Willow Log x10
+  - Junk Wood
+  - Junk Wood
+  - Crafting cost: 4,900
+  - Dead Tree Log | Dead Tree Log x10
+  - Colored Wood
+  - Colored Wood
+  - Crafting cost: 4,700
+  - Goof Tree Log | Goof Tree Log x10
+  - Chestnut Wood
+  - Chestnut Wood
+  - Crafting cost: 6,000
+  - Chestnut Tree Log | Chestnut Tree Log x10
+  - Pine Block
+  - Pine Block
+  - Crafting cost: 5,800
+  - Pine Tree Log | Pine Tree Log x10
