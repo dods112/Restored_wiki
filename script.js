@@ -568,14 +568,6 @@ function drawHome(){
     <div class="step"><h4>Craft your gear</h4><p>Bring materials and the coin fee to the right NPC to craft weapons and armor.</p></div>
    </div></div>
 
-  <div class="sec"><h2>${ICON("link")}Game resources</h2>
-   <div class="res">
-    <a href="https://helmet-heroes.fandom.com/" target="_blank" rel="noopener">${ICON("link")}<div><b>Helmet Heroes Fandom Wiki</b><small>The source wiki for this archive's game data (CC BY-SA).</small></div></a>
-    <a href="https://www.helmet-heroes.com/" target="_blank" rel="noopener">${ICON("link")}<div><b>Helmet-Heroes.com</b><small>Official game website and account portal.</small></div></a>
-    <div>${ICON("database")}<div><b>Local item icons</b><small>Item icons load from <code>helmet_heroes_by_category/</code> in this folder.</small></div></div>
-    <a href="#home" data-clear="1">${ICON("search")}<div><b>Search the archive</b><small>Search across every weapon, recipe, fish, wood and pet at once.</small></div></a>
-   </div></div>
-
   <div class="sec"><h2>${ICON("star")}Recently updated</h2>
    <div class="list">
     <a href="#weapons">${ICON("weapons")}<b>Weapon database</b><small>${WEAPONS.length} weapons across all four categories</small></a>
